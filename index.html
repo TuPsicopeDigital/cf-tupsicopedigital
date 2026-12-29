@@ -1,0 +1,1546 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive" />
+  <title>Conciencia Fonológica (Orden Progresivo Completo) — Tu Psicope Digital</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Lora:ital,wght@0,500;1,400;1,500&family=Nunito:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg-crema: #F8F6F2;
+      --violeta-sereno: #6B4E9B;
+      --lila-suave: #B8A1D9;
+      --madera-clara: #D8C3A5;
+      --carbon-suave: #2D2A32;
+    }
+
+    body {
+      background-color: var(--bg-crema);
+      color: var(--carbon-suave);
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    .font-titulo {
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .font-acento {
+      font-family: 'Lora', serif;
+    }
+
+    .touch-target {
+      min-height: 56px;
+      min-width: 56px;
+    }
+
+    .card-tile {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .card-tile:hover {
+      transform: translateY(-2px);
+    }
+
+    .card-tile:active {
+      transform: scale(0.985);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .card-tile,
+      .transition,
+      [class*="transition"] {
+        transition: none !important;
+        animation: none !important;
+      }
+      .card-tile:hover,
+      .card-tile:active {
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-[#B8A1D9]/40">
+  <div class="min-h-screen flex flex-col">
+    <!-- Encabezado con selector de vista (Vista Niño / Panel Terapeuta) y Modal Terapeuta -->
+    <header class="w-full border-b border-[#D8C3A5]/70 bg-[#F8F6F2]/95 sticky top-0 z-30 backdrop-blur-sm">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-[#6B4E9B]/10 border border-[#B8A1D9] flex items-center justify-center text-[#6B4E9B]">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              <path d="M12 6c1.5 1.5 1.5 4.5 0 6" />
+            </svg>
+          </div>
+          <div>
+            <p class="font-titulo font-extrabold text-base text-[#2D2A32] leading-tight">Tu Psicope Digital</p>
+            <p class="text-xs text-[#6B4E9B] font-medium">@tupsicopedigital · Orden progresivo completo (6 etapas)</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="inline-flex rounded-2xl bg-white border border-[#D8C3A5] p-1" role="tablist" aria-label="Cambiar vista principal">
+            <button
+              id="tab-view-child"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              class="touch-target px-4 py-2 rounded-xl text-sm font-titulo font-bold bg-[#6B4E9B] text-white"
+            >
+              Vista Niño
+            </button>
+            <button
+              id="tab-view-therapist"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              class="touch-target px-4 py-2 rounded-xl text-sm font-titulo font-bold text-[#2D2A32] hover:bg-[#F8F6F2]"
+            >
+              Panel Terapeuta
+            </button>
+          </div>
+
+          <button
+            id="btn-open-modal"
+            type="button"
+            class="touch-target px-4 py-2 rounded-2xl border border-[#6B4E9B]/40 bg-white text-[#6B4E9B] font-titulo font-bold text-sm hover:bg-[#6B4E9B]/5 flex items-center gap-2"
+            aria-haspopup="dialog"
+            aria-controls="therapist-modal"
+          >
+            <span class="w-2.5 h-2.5 rounded-full bg-[#6B4E9B]"></span>
+            Modal Terapeuta
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+      <!-- Banner de respaldo TTS -->
+      <div
+        id="tts-fallback-banner"
+        role="status"
+        aria-live="polite"
+        class="hidden rounded-2xl bg-white border border-[#D8C3A5] px-4 py-3 text-xs sm:text-sm text-[#2D2A32] flex flex-wrap items-center justify-between gap-2"
+      >
+        <span id="tts-fallback-text"></span>
+        <span class="font-titulo font-bold text-[#6B4E9B]">Lectura visual activa</span>
+      </div>
+
+      <!-- VISTA 1: TABLERO LIMPIO DEL NIÑO -->
+      <section id="view-child" aria-label="Vista Niño" class="space-y-5">
+        <div class="bg-white/95 border border-[#D8C3A5]/80 rounded-3xl p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span id="child-round-badge" class="px-3 py-1 rounded-full text-xs font-titulo font-bold bg-[#6B4E9B]/12 text-[#6B4E9B]">
+                Ronda 1 de 24
+              </span>
+              <span id="child-stage-badge" class="px-3 py-1 rounded-full text-xs font-medium bg-[#D8C3A5]/50 text-[#2D2A32]">
+                Etapa 1
+              </span>
+              <span id="child-level-badge" class="px-3 py-1 rounded-full text-xs font-medium bg-[#B8A1D9]/30 text-[#2D2A32]">
+                inicial
+              </span>
+            </div>
+            <h1 id="child-round-title" class="font-titulo font-extrabold text-xl sm:text-2xl text-[#2D2A32]"></h1>
+            <p id="child-round-subtitle" class="font-acento italic text-sm sm:text-base text-[#6B4E9B]"></p>
+          </div>
+
+          <div class="flex items-center gap-2 self-start sm:self-center">
+            <button
+              id="btn-prev-round"
+              type="button"
+              class="touch-target px-4 py-2 rounded-xl border border-[#D8C3A5] text-sm font-titulo font-bold text-[#2D2A32] hover:bg-[#F8F6F2] disabled:opacity-40"
+            >
+              Anterior
+            </button>
+            <button
+              id="btn-next-round"
+              type="button"
+              class="touch-target px-4 py-2 rounded-xl bg-[#6B4E9B] text-white text-sm font-titulo font-bold hover:bg-[#5b4186] disabled:opacity-40"
+            >
+              Siguiente
+            </button>
+          </div>
+        </div>
+
+        <div class="w-full h-2.5 rounded-full bg-[#D8C3A5]/45 overflow-hidden" aria-hidden="true">
+          <div id="child-progress-bar" class="h-full bg-[#6B4E9B] rounded-full transition-all duration-300" style="width: 4%;"></div>
+        </div>
+
+        <!-- Tablero interactivo -->
+        <div id="child-round-view" class="bg-white border border-[#D8C3A5]/80 rounded-3xl p-5 sm:p-8 shadow-sm space-y-6">
+          <div class="flex flex-col md:flex-row items-center justify-between gap-4 border-b border-[#F8F6F2] pb-5">
+            <div class="flex items-center gap-4">
+              <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-3xl bg-[#F8F6F2] border-2 border-[#B8A1D9] flex items-center justify-center shrink-0">
+                <span id="child-target-letter" class="font-titulo font-extrabold text-4xl sm:text-5xl text-[#6B4E9B]">A</span>
+              </div>
+              <div class="space-y-1.5 text-center md:text-left">
+                <div class="flex flex-wrap items-center justify-center md:justify-start gap-2">
+                  <p id="child-instruction" class="font-medium text-base sm:text-lg text-[#2D2A32]"></p>
+                  <button
+                    id="btn-tts-instruction"
+                    type="button"
+                    aria-label="Escuchar consigna en voz alta"
+                    class="tts-control px-3 py-1.5 rounded-xl border border-[#6B4E9B]/35 bg-[#F8F6F2] hover:bg-[#6B4E9B]/10 text-[#6B4E9B] font-titulo font-bold text-xs inline-flex items-center gap-1.5 disabled:opacity-40"
+                  >
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                      <path d="M11 5L6 9H2v6h4l5 4V5z" />
+                      <path d="M15.5 8.5a5 5 0 0 1 0 7" />
+                    </svg>
+                    Escuchar consigna
+                  </button>
+                </div>
+                <p id="child-status-msg" class="text-sm font-medium text-[#6B4E9B] min-h-[1.25rem]" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2.5">
+              <button
+                id="btn-child-hint"
+                type="button"
+                class="touch-target px-4 py-2.5 rounded-2xl bg-[#D8C3A5]/50 hover:bg-[#D8C3A5]/75 text-[#2D2A32] font-titulo font-bold text-sm flex items-center gap-2"
+              >
+                <svg class="w-4 h-4 text-[#6B4E9B]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 8v4" />
+                  <circle cx="12" cy="16" r="1.2" fill="currentColor" />
+                </svg>
+                Pista fonética
+              </button>
+              <button
+                id="btn-child-check"
+                type="button"
+                class="touch-target px-5 py-2.5 rounded-2xl bg-[#6B4E9B] hover:bg-[#5b4186] text-white font-titulo font-bold text-sm"
+              >
+                Verificar
+              </button>
+            </div>
+          </div>
+
+          <div id="child-hint-panel" class="hidden rounded-2xl bg-[#F8F6F2] border border-[#B8A1D9] p-4 space-y-2 text-sm text-[#2D2A32]">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <p class="font-titulo font-bold text-[#6B4E9B]">Apoyo fonético</p>
+              <button
+                id="btn-tts-hint"
+                type="button"
+                aria-label="Escuchar pista fonética en voz alta"
+                class="tts-control px-3 py-1.5 rounded-xl border border-[#6B4E9B]/35 bg-white hover:bg-[#6B4E9B]/10 text-[#6B4E9B] font-titulo font-bold text-xs inline-flex items-center gap-1.5 disabled:opacity-40"
+              >
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M11 5L6 9H2v6h4l5 4V5z" />
+                  <path d="M15.5 8.5a5 5 0 0 1 0 7" />
+                </svg>
+                Escuchar pista
+              </button>
+            </div>
+            <p id="child-hint-text"></p>
+            <p id="child-hint-articulatory" class="font-acento italic text-xs sm:text-sm text-[#2D2A32]/80"></p>
+          </div>
+
+          <div id="child-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+
+          <div id="child-matching-zone" class="hidden space-y-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
+              <div class="rounded-2xl bg-[#F8F6F2] border border-[#D8C3A5] p-4 space-y-3">
+                <p class="font-titulo font-bold text-sm text-[#6B4E9B] uppercase tracking-wide">1. Elegí una tarjeta</p>
+                <div id="child-match-words" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+              </div>
+              <div class="rounded-2xl bg-[#F8F6F2] border border-[#B8A1D9] p-4 space-y-3">
+                <p class="font-titulo font-bold text-sm text-[#6B4E9B] uppercase tracking-wide">2. Asociá con su sonido inicial</p>
+                <div id="child-match-targets" class="space-y-3"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pantalla de cierre -->
+        <div id="child-completion-view" class="hidden bg-white border border-[#D8C3A5]/80 rounded-3xl p-8 sm:p-10 text-center shadow-sm space-y-6">
+          <div class="mx-auto w-24 h-24 rounded-full bg-[#B8A1D9]/30 border-2 border-[#6B4E9B]/40 flex items-center justify-center text-[#6B4E9B]">
+            <svg class="w-12 h-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="9" r="5.5" />
+              <path d="M9.5 14.2 8 21l4-2 4 2-1.5-6.8" />
+            </svg>
+          </div>
+          <div class="space-y-2">
+            <p class="font-acento italic text-lg text-[#6B4E9B]">¡Hermoso trabajo de escucha!</p>
+            <h2 class="font-titulo font-extrabold text-2xl sm:text-3xl text-[#2D2A32]">Completaste las rondas</h2>
+            <p id="child-completion-text" class="text-sm sm:text-base text-[#2D2A32]/80 max-w-xl mx-auto"></p>
+          </div>
+          <div class="flex flex-wrap items-center justify-center gap-3">
+            <button
+              id="btn-play-again"
+              type="button"
+              class="touch-target px-6 py-3 rounded-2xl bg-[#6B4E9B] hover:bg-[#5b4186] text-white font-titulo font-bold text-base"
+            >
+              Volver a jugar
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISTA 2: PANEL COMPLETO DEL TERAPEUTA -->
+      <section id="view-therapist" aria-label="Panel Terapeuta" class="hidden space-y-6">
+        <div class="bg-white border border-[#D8C3A5]/80 rounded-3xl p-6 shadow-sm space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#F8F6F2] pb-4">
+            <div>
+              <h1 class="font-titulo font-extrabold text-2xl text-[#6B4E9B]">Panel del Terapeuta</h1>
+              <p class="text-sm text-[#2D2A32]/75">Etapas progresivas, criterios pedagógicos, voz rioplatense, registro clínico y JSON en vivo</p>
+            </div>
+            <button
+              id="btn-back-to-child"
+              type="button"
+              class="touch-target px-4 py-2.5 rounded-2xl bg-[#6B4E9B] text-white font-titulo font-bold text-sm hover:bg-[#5b4186]"
+            >
+              Volver a Vista Niño
+            </button>
+          </div>
+
+          <div id="therapist-controls-mount" class="grid grid-cols-1 lg:grid-cols-2 gap-6"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- MODAL / DRAWER RÁPIDO DEL TERAPEUTA -->
+    <div
+      id="therapist-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-therapist-title"
+      class="hidden fixed inset-0 z-50 bg-[#2D2A32]/45 backdrop-blur-[1px] flex justify-end"
+    >
+      <div class="w-full max-w-md bg-[#F8F6F2] h-full overflow-y-auto p-5 sm:p-6 shadow-2xl border-l border-[#D8C3A5] space-y-5">
+        <div class="flex items-center justify-between border-b border-[#D8C3A5]/70 pb-3">
+          <div>
+            <h2 id="modal-therapist-title" class="font-titulo font-extrabold text-lg text-[#6B4E9B]">Modal Terapeuta</h2>
+            <p class="text-xs text-[#2D2A32]/70">Acceso rápido sin salir de la pestaña compartida</p>
+          </div>
+          <button
+            id="btn-close-modal"
+            type="button"
+            class="touch-target px-3 py-1.5 rounded-xl border border-[#6B4E9B] text-[#6B4E9B] font-titulo font-bold text-xs hover:bg-[#6B4E9B]/10"
+          >
+            Cerrar
+          </button>
+        </div>
+
+        <div id="therapist-modal-mount" class="space-y-5"></div>
+      </div>
+    </div>
+
+    <!-- Plantilla interna de controles del terapeuta -->
+    <template id="therapist-controls-template">
+      <div class="space-y-4">
+        <!-- Filtro por Etapa progresiva + Nivel + Ronda -->
+        <div class="rounded-2xl bg-white border border-[#D8C3A5] p-4 space-y-3">
+          <p class="font-titulo font-bold text-xs uppercase text-[#6B4E9B]">Etapa progresiva y filtro</p>
+          <select aria-label="Seleccionar etapa progresiva" class="t-stage-select w-full rounded-xl border border-[#B8A1D9] bg-[#F8F6F2] px-3 py-2.5 text-xs font-titulo font-bold text-[#2D2A32]"></select>
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar por nivel">
+            <button type="button" data-filter="todas" class="t-filter-btn px-3 py-2 rounded-xl text-xs font-titulo font-bold border">Todos</button>
+            <button type="button" data-filter="inicial" class="t-filter-btn px-3 py-2 rounded-xl text-xs font-titulo font-bold border">Inicial</button>
+            <button type="button" data-filter="intermedio" class="t-filter-btn px-3 py-2 rounded-xl text-xs font-titulo font-bold border">Intermedio</button>
+            <button type="button" data-filter="apoyo_consolidacion" class="t-filter-btn px-3 py-2 rounded-xl text-xs font-titulo font-bold border">Apoyo</button>
+          </div>
+          <select aria-label="Seleccionar ronda" class="t-round-select w-full rounded-xl border border-[#D8C3A5] bg-[#F8F6F2] px-3 py-2.5 text-sm text-[#2D2A32]"></select>
+        </div>
+
+        <!-- Control de Lectura en Voz Alta (Español Rioplatense) -->
+        <div class="rounded-2xl bg-white border border-[#B8A1D9] p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <p class="font-titulo font-bold text-xs uppercase text-[#6B4E9B]">Voz en español rioplatense</p>
+            <span class="t-tts-status text-[11px] text-[#2D2A32]/70">Listo</span>
+          </div>
+
+          <label class="touch-target flex items-center justify-between gap-3 p-3 rounded-2xl bg-[#F8F6F2] cursor-pointer">
+            <span class="text-sm font-medium">Activar lectura en voz alta</span>
+            <input type="checkbox" class="t-toggle-tts-enabled w-5 h-5 accent-[#6B4E9B]" />
+          </label>
+
+          <label class="touch-target flex items-center justify-between gap-3 p-3 rounded-2xl bg-[#F8F6F2] cursor-pointer">
+            <span class="text-sm font-medium">Leer etiqueta de tarjeta al tocar</span>
+            <input type="checkbox" class="t-toggle-tts-cards w-5 h-5 accent-[#6B4E9B]" />
+          </label>
+
+          <label class="block space-y-1">
+            <span class="text-xs font-medium text-[#2D2A32]">Voz priorizada (es-AR / es-UY / es-419 / es-ES)</span>
+            <select class="t-tts-voice-select w-full rounded-xl border border-[#D8C3A5] bg-[#F8F6F2] px-3 py-2 text-xs text-[#2D2A32]"></select>
+          </label>
+
+          <label class="block space-y-1">
+            <div class="flex items-center justify-between text-xs">
+              <span class="font-medium text-[#2D2A32]">Velocidad de lectura</span>
+              <span class="t-tts-rate-value font-titulo font-bold text-[#6B4E9B]">0.92x</span>
+            </div>
+            <input type="range" min="0.8" max="1.1" step="0.02" class="t-tts-rate w-full accent-[#6B4E9B]" />
+          </label>
+
+          <div class="flex gap-2">
+            <button type="button" class="t-tts-test flex-1 py-2 px-3 rounded-xl border border-[#6B4E9B] text-[#6B4E9B] font-titulo font-bold text-xs hover:bg-[#6B4E9B]/5">
+              Probar voz
+            </button>
+            <button type="button" class="t-tts-stop py-2 px-3 rounded-xl bg-[#D8C3A5]/60 text-[#2D2A32] font-titulo font-bold text-xs hover:bg-[#D8C3A5]">
+              Detener
+            </button>
+          </div>
+        </div>
+
+        <!-- Adaptaciones visuales -->
+        <div class="rounded-2xl bg-white border border-[#D8C3A5] p-4 space-y-2.5">
+          <p class="font-titulo font-bold text-xs uppercase text-[#6B4E9B]">Adaptaciones visuales</p>
+          <label class="touch-target flex items-center justify-between gap-3 p-3 rounded-2xl bg-[#F8F6F2] cursor-pointer">
+            <span class="text-sm font-medium">Mostrar / ocultar respuestas</span>
+            <input type="checkbox" class="t-toggle-answers w-5 h-5 accent-[#6B4E9B]" />
+          </label>
+          <label class="touch-target flex items-center justify-between gap-3 p-3 rounded-2xl bg-[#F8F6F2] cursor-pointer">
+            <span class="text-sm font-medium">Pista automática</span>
+            <input type="checkbox" class="t-toggle-auto-hint w-5 h-5 accent-[#6B4E9B]" />
+          </label>
+          <label class="touch-target flex items-center justify-between gap-3 p-3 rounded-2xl bg-[#F8F6F2] cursor-pointer">
+            <span class="text-sm font-medium">Ocultar distractores</span>
+            <input type="checkbox" class="t-toggle-hide-distractors w-5 h-5 accent-[#6B4E9B]" />
+          </label>
+          <label class="touch-target flex items-center justify-between gap-3 p-3 rounded-2xl bg-[#F8F6F2] cursor-pointer">
+            <span class="text-sm font-medium">Mayúscula / imprenta minúscula</span>
+            <input type="checkbox" class="t-toggle-case w-5 h-5 accent-[#6B4E9B]" />
+          </label>
+          <div class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-[#F8F6F2]">
+            <span class="text-sm font-medium">Temporizador</span>
+            <span class="px-2.5 py-1 rounded-full text-xs font-titulo font-bold bg-[#B8A1D9]/35 text-[#2D2A32]">Sin reloj (baja ansiedad)</span>
+          </div>
+          <button type="button" class="t-reset-round touch-target w-full py-2.5 rounded-2xl border border-[#6B4E9B] text-[#6B4E9B] font-titulo font-bold text-sm hover:bg-[#6B4E9B]/5">
+            Reiniciar ronda actual
+          </button>
+        </div>
+
+        <!-- Notas pedagógicas explícitas sobre el orden progresivo -->
+        <details class="rounded-2xl bg-white border border-[#D8C3A5] p-4 space-y-2 text-xs" open>
+          <summary class="font-titulo font-bold uppercase text-[#6B4E9B] cursor-pointer">Criterio pedagógico del orden progresivo</summary>
+          <ul class="space-y-1.5 text-[#2D2A32]/90 leading-relaxed pt-1">
+            <li><strong>Visibilidad articulatoria y continuidad:</strong> se inicia con vocales abiertas/sostenibles (A, E, O, U, I) y consonantes bilabiales/nasales visibles (M, P, B) antes de rasgos finos.</li>
+            <li><strong>Sin ambigüedad coarticulatoria temprana:</strong> se introducen alveolares y dentales (S, L, T, D, N) con contrastes claros antes de vibrantes (R, RR) y velares/palatales (K/C, G, J, Ñ).</li>
+            <li><strong>Contrastes antes de dígrafos y rioplatense:</strong> CH, LL y Y se trabajan tras consolidar oclusivas y fricativas, atendiendo al seseo y yeísmo rioplatense.</li>
+            <li><strong>H muda y letras de baja frecuencia:</strong> H se aborda explícitamente como grafema sin sonido propio (conciencia ortográfica asociada), y F, V, Q, X, Z, W se ubican en etapas de consolidación.</li>
+          </ul>
+        </details>
+      </div>
+
+      <div class="space-y-4">
+        <div class="rounded-2xl bg-white border border-[#D8C3A5] p-4 space-y-1 text-xs">
+          <p class="font-titulo font-bold text-[#6B4E9B] uppercase">Consigna clínica de la ronda</p>
+          <p class="t-cue text-[#2D2A32] leading-relaxed"></p>
+          <p class="t-stage-rationale font-acento italic text-[#6B4E9B] pt-1"></p>
+        </div>
+
+        <div class="rounded-2xl bg-white border border-[#D8C3A5] p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <p class="font-titulo font-bold text-xs uppercase text-[#6B4E9B]">Registro de sesión</p>
+            <span class="t-log-count text-xs text-[#2D2A32]/70">0 registros</span>
+          </div>
+          <input type="text" placeholder="Nota clínica para la próxima verificación..." class="t-note-input w-full rounded-xl border border-[#D8C3A5] bg-[#F8F6F2] px-3 py-2 text-xs text-[#2D2A32]" />
+          <div class="flex gap-2">
+            <button type="button" class="t-export-json touch-target flex-1 py-2 px-3 rounded-xl bg-[#6B4E9B] text-white font-titulo font-bold text-xs hover:bg-[#5b4186]">Exportar JSON</button>
+            <button type="button" class="t-export-csv touch-target flex-1 py-2 px-3 rounded-xl bg-[#D8C3A5] text-[#2D2A32] font-titulo font-bold text-xs hover:bg-[#cbb392]">Exportar CSV</button>
+          </div>
+          <div class="t-log-list max-h-44 overflow-y-auto space-y-1.5 text-xs"></div>
+        </div>
+
+        <details class="rounded-2xl bg-white border border-[#D8C3A5] p-4 space-y-2.5">
+          <summary class="font-titulo font-bold text-xs uppercase text-[#6B4E9B] cursor-pointer">Editor JSON en vivo</summary>
+          <textarea rows="6" aria-label="Editor JSON en vivo" class="t-json-editor w-full rounded-xl border border-[#D8C3A5] bg-[#F8F6F2] p-2.5 text-[11px] font-mono text-[#2D2A32]"></textarea>
+          <div class="flex gap-2">
+            <button type="button" class="t-apply-json touch-target flex-1 py-2 px-3 rounded-xl bg-[#6B4E9B] text-white font-titulo font-bold text-xs hover:bg-[#5b4186]">Aplicar JSON</button>
+            <label class="t-upload-label touch-target py-2 px-3 rounded-xl border border-[#6B4E9B] text-[#6B4E9B] font-titulo font-bold text-xs cursor-pointer flex items-center justify-center">
+              Subir .json
+              <input type="file" accept=".json,application/json" class="t-upload-file hidden" />
+            </label>
+          </div>
+          <p class="t-json-feedback text-xs text-[#6B4E9B] min-h-[1rem]" role="status"></p>
+        </details>
+      </div>
+    </template>
+
+    <footer class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-4 text-xs text-[#2D2A32]/70 flex flex-wrap items-center justify-between gap-2">
+      <span>Atajos: 1–5 elegir tarjeta · Enter verificar · Flechas navegar · Esc cerrar modal</span>
+      <span>Tu Psicope Digital (@tupsicopedigital)</span>
+    </footer>
+  </div>
+
+  <script>
+    const STAGES = [
+      { id: 'etapa_1', label: 'Etapa 1 · Vocales base', rationale: 'Vocales abiertas y cerradas de alta discriminación auditiva y apoyo visual inmediato.' },
+      { id: 'etapa_2', label: 'Etapa 2 · Nasales y bilabiales', rationale: 'Cierre labial y resonancia nasal visibles (M, P, B) para anclar el inicio de palabra.' },
+      { id: 'etapa_3', label: 'Etapa 3 · Alveolares y dentales', rationale: 'Fricativas y oclusivas anteriores (S, L, T, D, N) con contraste progresivo.' },
+      { id: 'etapa_4', label: 'Etapa 4 · Vibrantes y labiodentales', rationale: 'Incorporación de F/V y vibrantes (R simple y RR múltiple) tras estabilizar puntos anteriores.' },
+      { id: 'etapa_5', label: 'Etapa 5 · Velares y palatales', rationale: 'Sonidos posteriores y palatales (K/C, G, J, Ñ) evitando coarticulaciones ambiguas iniciales.' },
+      { id: 'etapa_6', label: 'Etapa 6 · Dígrafos, rioplatense y H muda', rationale: 'CH, LL/Y (yeísmo y seseo rioplatense), H muda explícita y grafías de baja frecuencia (Q, X, Z, W).' }
+    ];
+
+    const INITIAL_DATASET = {
+      meta: {
+        marca: 'Tu Psicope Digital',
+        handle: '@tupsicopedigital',
+        recurso: 'Conciencia fonológica — Orden progresivo completo',
+        region: 'es-AR',
+        rango_etario: '6 a 8 años',
+        version: '2.0.0-progresivo'
+      },
+      rondas: [
+        {
+          id: 1, etapa: 'etapa_1', titulo: 'Sonido inicial con A', mecanica: 'sonido_inicial', nivel: 'inicial',
+          objetivo: { letra: 'A', variantes_texto: { mayuscula: 'A', imprenta_minuscula: 'a' } },
+          consigna_nino: 'Tocá los dibujos que empiezan con A.', consigna_terapeuta: 'Alargar la vocal /a/ antes de señalar.',
+          pista: { texto: 'Sostené: aaaa-vión, aaaa-rbol, aaaa-raña.', apoyo_articulatorio: 'Boca abierta y relajada.', resaltar_inicial: true },
+          opciones: [
+            { id: 'avion', etiqueta: 'Avión', inicial: 'A', es_objetivo: true, aria_label: 'Avión, empieza con A' },
+            { id: 'arana', etiqueta: 'Araña', inicial: 'A', es_objetivo: true, aria_label: 'Araña, empieza con A' },
+            { id: 'arbol', etiqueta: 'Árbol', inicial: 'A', es_objetivo: true, aria_label: 'Árbol, empieza con A' },
+            { id: 'oso', etiqueta: 'Oso', inicial: 'O', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Oso, distractor' }
+          ],
+          respuesta_correcta: { ids: ['avion', 'arana', 'arbol'] }
+        },
+        {
+          id: 2, etapa: 'etapa_1', titulo: 'Sonido inicial con E', mecanica: 'sonido_inicial', nivel: 'inicial',
+          objetivo: { letra: 'E', variantes_texto: { mayuscula: 'E', imprenta_minuscula: 'e' } },
+          consigna_nino: 'Elegí los dibujos que empiezan con E.', consigna_terapeuta: 'Evitar deslizar hacia /i/.',
+          pista: { texto: 'Sostené: eeee-strella, eeee-scalera.', apoyo_articulatorio: 'Comisuras levemente extendidas.', resaltar_inicial: true },
+          opciones: [
+            { id: 'elefante', etiqueta: 'Elefante', inicial: 'E', es_objetivo: true, aria_label: 'Elefante, empieza con E' },
+            { id: 'escalera', etiqueta: 'Escalera', inicial: 'E', es_objetivo: true, aria_label: 'Escalera, empieza con E' },
+            { id: 'estrella', etiqueta: 'Estrella', inicial: 'E', es_objetivo: true, aria_label: 'Estrella, empieza con E' },
+            { id: 'iman', etiqueta: 'Imán', inicial: 'I', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Imán, distractor' }
+          ],
+          respuesta_correcta: { ids: ['elefante', 'escalera', 'estrella'] }
+        },
+        {
+          id: 3, etapa: 'etapa_1', titulo: 'Intruso vocálico con O', mecanica: 'intruso_fonologico', nivel: 'inicial',
+          objetivo: { letra: 'O', variantes_texto: { mayuscula: 'O', imprenta_minuscula: 'o' } },
+          consigna_nino: 'Tres empiezan con O. Tocá la que NO empieza con O.', consigna_terapeuta: 'Contrastar redondeo labial.',
+          pista: { texto: 'Oso, ola y ojo empiezan con O; ¿cuál empieza con U?', apoyo_articulatorio: 'Labios redondeados.', resaltar_inicial: true },
+          opciones: [
+            { id: 'oso', etiqueta: 'Oso', inicial: 'O', es_objetivo: false, aria_label: 'Oso, con O' },
+            { id: 'ola', etiqueta: 'Ola', inicial: 'O', es_objetivo: false, aria_label: 'Ola, con O' },
+            { id: 'ojo', etiqueta: 'Ojo', inicial: 'O', es_objetivo: false, aria_label: 'Ojo, con O' },
+            { id: 'uva', etiqueta: 'Uva', inicial: 'U', es_objetivo: true, aria_label: 'Uva, intruso' }
+          ],
+          respuesta_correcta: { ids: ['uva'] }
+        },
+        {
+          id: 4, etapa: 'etapa_1', titulo: 'Sonido inicial con U e I', mecanica: 'emparejamiento_sonido', nivel: 'apoyo_consolidacion',
+          objetivo: { letra: 'U', variantes_texto: { mayuscula: 'U', imprenta_minuscula: 'u' } },
+          consigna_nino: 'Agrupá las tarjetas que empiezan con U y las de otras vocales.', consigna_terapeuta: 'Consolidar cierre vocálico U vs I.',
+          pista: { texto: 'Uva y unicornio van con U; imán e isla van con I.', apoyo_articulatorio: 'Proyección labial estrecha en U.', resaltar_inicial: true },
+          opciones: [
+            { id: 'uva', etiqueta: 'Uva', inicial: 'U', es_objetivo: true, aria_label: 'Uva, con U' },
+            { id: 'unicornio', etiqueta: 'Unicornio', inicial: 'U', es_objetivo: true, aria_label: 'Unicornio, con U' },
+            { id: 'iman', etiqueta: 'Imán', inicial: 'I', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Imán, con I' },
+            { id: 'isla', etiqueta: 'Isla', inicial: 'I', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Isla, con I' }
+          ],
+          respuesta_correcta: { ids: ['uva', 'unicornio'] }
+        },
+        {
+          id: 5, etapa: 'etapa_2', titulo: 'Intruso fonológico con M', mecanica: 'intruso_fonologico', nivel: 'intermedio',
+          objetivo: { letra: 'M', variantes_texto: { mayuscula: 'M', imprenta_minuscula: 'm' } },
+          consigna_nino: 'Marcá la tarjeta que NO empieza con M.', consigna_terapeuta: 'Comparar M-M-M frente a S.',
+          pista: { texto: 'Mesa, mono y mariposa empiezan con M; sol empieza con S.', apoyo_articulatorio: 'Labios cerrados con vibración suave.', resaltar_inicial: true },
+          opciones: [
+            { id: 'mesa', etiqueta: 'Mesa', inicial: 'M', es_objetivo: false, aria_label: 'Mesa' },
+            { id: 'mono', etiqueta: 'Mono', inicial: 'M', es_objetivo: false, aria_label: 'Mono' },
+            { id: 'mariposa', etiqueta: 'Mariposa', inicial: 'M', es_objetivo: false, aria_label: 'Mariposa' },
+            { id: 'sol', etiqueta: 'Sol', inicial: 'S', es_objetivo: true, aria_label: 'Sol, intruso' }
+          ],
+          respuesta_correcta: { ids: ['sol'] }
+        },
+        {
+          id: 6, etapa: 'etapa_2', titulo: 'Sonido inicial con P', mecanica: 'sonido_inicial', nivel: 'inicial',
+          objetivo: { letra: 'P', variantes_texto: { mayuscula: 'P', imprenta_minuscula: 'p' } },
+          consigna_nino: 'Tocá las palabras que empiezan con P.', consigna_terapeuta: 'Soplo bilabial breve.',
+          pista: { texto: 'Pelota, pato y pera empiezan con P.', apoyo_articulatorio: 'Cierre y apertura rápida de labios.', resaltar_inicial: true },
+          opciones: [
+            { id: 'pelota', etiqueta: 'Pelota', inicial: 'P', es_objetivo: true, aria_label: 'Pelota' },
+            { id: 'pato', etiqueta: 'Pato', inicial: 'P', es_objetivo: true, aria_label: 'Pato' },
+            { id: 'pera', etiqueta: 'Pera', inicial: 'P', es_objetivo: true, aria_label: 'Pera' },
+            { id: 'taza', etiqueta: 'Taza', inicial: 'T', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Taza, distractor' }
+          ],
+          respuesta_correcta: { ids: ['pelota', 'pato', 'pera'] }
+        },
+        {
+          id: 7, etapa: 'etapa_2', titulo: 'Sonido inicial con B', mecanica: 'sonido_inicial', nivel: 'intermedio',
+          objetivo: { letra: 'B', variantes_texto: { mayuscula: 'B', imprenta_minuscula: 'b' } },
+          consigna_nino: 'Elegí los dibujos que empiezan con B.', consigna_terapeuta: 'Bilabial sonora en contraste con P.',
+          pista: { texto: 'Barco, balón y banana empiezan con B.', apoyo_articulatorio: 'Vibración en los labios al abrir.', resaltar_inicial: true },
+          opciones: [
+            { id: 'barco', etiqueta: 'Barco', inicial: 'B', es_objetivo: true, aria_label: 'Barco' },
+            { id: 'balon', etiqueta: 'Balón', inicial: 'B', es_objetivo: true, aria_label: 'Balón' },
+            { id: 'banana', etiqueta: 'Banana', inicial: 'B', es_objetivo: true, aria_label: 'Banana' },
+            { id: 'dado', etiqueta: 'Dado', inicial: 'D', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Dado, distractor' }
+          ],
+          respuesta_correcta: { ids: ['barco', 'balon', 'banana'] }
+        },
+        {
+          id: 8, etapa: 'etapa_3', titulo: 'Intruso fonológico con S', mecanica: 'intruso_fonologico', nivel: 'intermedio',
+          objetivo: { letra: 'S', variantes_texto: { mayuscula: 'S', imprenta_minuscula: 's' } },
+          consigna_nino: 'Encontrá el dibujo que NO empieza con S.', consigna_terapeuta: 'Fricativa continua inicial.',
+          pista: { texto: 'Sapo, silla y sandía suenan con S; lápiz con L.', apoyo_articulatorio: 'Lengua cerca de los dientes superiores.', resaltar_inicial: true },
+          opciones: [
+            { id: 'sapo', etiqueta: 'Sapo', inicial: 'S', es_objetivo: false, aria_label: 'Sapo' },
+            { id: 'silla', etiqueta: 'Silla', inicial: 'S', es_objetivo: false, aria_label: 'Silla' },
+            { id: 'sandia', etiqueta: 'Sandía', inicial: 'S', es_objetivo: false, aria_label: 'Sandía' },
+            { id: 'lapiz', etiqueta: 'Lápiz', inicial: 'L', es_objetivo: true, aria_label: 'Lápiz, intruso' }
+          ],
+          respuesta_correcta: { ids: ['lapiz'] }
+        },
+        {
+          id: 9, etapa: 'etapa_3', titulo: 'Emparejamiento con L', mecanica: 'emparejamiento_sonido', nivel: 'apoyo_consolidacion',
+          objetivo: { letra: 'L', variantes_texto: { mayuscula: 'L', imprenta_minuscula: 'l' } },
+          consigna_nino: 'Agrupá las tarjetas que empiezan con L.', consigna_terapeuta: 'Lateral alveolar.',
+          pista: { texto: 'Luna, lupa y loro empiezan con L.', apoyo_articulatorio: 'Punta de la lengua arriba.', resaltar_inicial: true },
+          opciones: [
+            { id: 'luna', etiqueta: 'Luna', inicial: 'L', es_objetivo: true, aria_label: 'Luna' },
+            { id: 'lupa', etiqueta: 'Lupa', inicial: 'L', es_objetivo: true, aria_label: 'Lupa' },
+            { id: 'loro', etiqueta: 'Loro', inicial: 'L', es_objetivo: true, aria_label: 'Loro' },
+            { id: 'rana', etiqueta: 'Rana', inicial: 'R', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Rana' },
+            { id: 'dado', etiqueta: 'Dado', inicial: 'D', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Dado' }
+          ],
+          respuesta_correcta: { ids: ['luna', 'lupa', 'loro'] }
+        },
+        {
+          id: 10, etapa: 'etapa_3', titulo: 'Sonido inicial con T', mecanica: 'sonido_inicial', nivel: 'inicial',
+          objetivo: { letra: 'T', variantes_texto: { mayuscula: 'T', imprenta_minuscula: 't' } },
+          consigna_nino: 'Tocá las imágenes que empiezan con T.', consigna_terapeuta: 'Dental oclusiva sorda.',
+          pista: { texto: 'Taza, tortuga y tren empiezan con T.', apoyo_articulatorio: 'Toque breve detrás de los dientes.', resaltar_inicial: true },
+          opciones: [
+            { id: 'taza', etiqueta: 'Taza', inicial: 'T', es_objetivo: true, aria_label: 'Taza' },
+            { id: 'tortuga', etiqueta: 'Tortuga', inicial: 'T', es_objetivo: true, aria_label: 'Tortuga' },
+            { id: 'tren', etiqueta: 'Tren', inicial: 'T', es_objetivo: true, aria_label: 'Tren' },
+            { id: 'mesa', etiqueta: 'Mesa', inicial: 'M', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Mesa' }
+          ],
+          respuesta_correcta: { ids: ['taza', 'tortuga', 'tren'] }
+        },
+        {
+          id: 11, etapa: 'etapa_3', titulo: 'Sonido inicial con D', mecanica: 'sonido_inicial', nivel: 'intermedio',
+          objetivo: { letra: 'D', variantes_texto: { mayuscula: 'D', imprenta_minuscula: 'd' } },
+          consigna_nino: 'Marcá las tarjetas que empiezan con D.', consigna_terapeuta: 'Contrastar D con T.',
+          pista: { texto: 'Dado, dinosaurio y dedo empiezan con D.', apoyo_articulatorio: 'Dental sonora suave.', resaltar_inicial: true },
+          opciones: [
+            { id: 'dado', etiqueta: 'Dado', inicial: 'D', es_objetivo: true, aria_label: 'Dado' },
+            { id: 'dinosaurio', etiqueta: 'Dinosaurio', inicial: 'D', es_objetivo: true, aria_label: 'Dinosaurio' },
+            { id: 'dedo', etiqueta: 'Dedo', inicial: 'D', es_objetivo: true, aria_label: 'Dedo' },
+            { id: 'pato', etiqueta: 'Pato', inicial: 'P', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Pato' }
+          ],
+          respuesta_correcta: { ids: ['dado', 'dinosaurio', 'dedo'] }
+        },
+        {
+          id: 12, etapa: 'etapa_3', titulo: 'Intruso fonológico con N', mecanica: 'intruso_fonologico', nivel: 'intermedio',
+          objetivo: { letra: 'N', variantes_texto: { mayuscula: 'N', imprenta_minuscula: 'n' } },
+          consigna_nino: 'Elegí la palabra que NO empieza con N.', consigna_terapeuta: 'Nasal alveolar.',
+          pista: { texto: 'Nube, nido y nariz empiezan con N; luna empieza con L.', apoyo_articulatorio: 'Lengua arriba con salida nasal.', resaltar_inicial: true },
+          opciones: [
+            { id: 'nube', etiqueta: 'Nube', inicial: 'N', es_objetivo: false, aria_label: 'Nube' },
+            { id: 'nido', etiqueta: 'Nido', inicial: 'N', es_objetivo: false, aria_label: 'Nido' },
+            { id: 'nariz', etiqueta: 'Nariz', inicial: 'N', es_objetivo: false, aria_label: 'Nariz' },
+            { id: 'luna', etiqueta: 'Luna', inicial: 'L', es_objetivo: true, aria_label: 'Luna, intruso' }
+          ],
+          respuesta_correcta: { ids: ['luna'] }
+        },
+        {
+          id: 13, etapa: 'etapa_4', titulo: 'Sonido inicial con F', mecanica: 'sonido_inicial', nivel: 'inicial',
+          objetivo: { letra: 'F', variantes_texto: { mayuscula: 'F', imprenta_minuscula: 'f' } },
+          consigna_nino: 'Tocá lo que empieza con F.', consigna_terapeuta: 'Labiodental visible.',
+          pista: { texto: 'Foca, flor y fuego empiezan con F.', apoyo_articulatorio: 'Labio inferior roza dientes superiores.', resaltar_inicial: true },
+          opciones: [
+            { id: 'foca', etiqueta: 'Foca', inicial: 'F', es_objetivo: true, aria_label: 'Foca' },
+            { id: 'flor', etiqueta: 'Flor', inicial: 'F', es_objetivo: true, aria_label: 'Flor' },
+            { id: 'fuego', etiqueta: 'Fuego', inicial: 'F', es_objetivo: true, aria_label: 'Fuego' },
+            { id: 'pera', etiqueta: 'Pera', inicial: 'P', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Pera' }
+          ],
+          respuesta_correcta: { ids: ['foca', 'flor', 'fuego'] }
+        },
+        {
+          id: 14, etapa: 'etapa_4', titulo: 'Sonido inicial con V (rioplatense)', mecanica: 'sonido_inicial', nivel: 'apoyo_consolidacion',
+          objetivo: { letra: 'V', variantes_texto: { mayuscula: 'V', imprenta_minuscula: 'v' } },
+          consigna_nino: 'Marcá las tarjetas que empiezan con V.', consigna_terapeuta: 'En español rioplatense comparte sonido con B; trabajar conciencia ortográfica.',
+          pista: { texto: 'Vaca, vaso y vela empiezan con V.', apoyo_articulatorio: 'En el habla cotidiana suena igual que B.', resaltar_inicial: true },
+          opciones: [
+            { id: 'vaca', etiqueta: 'Vaca', inicial: 'V', es_objetivo: true, aria_label: 'Vaca' },
+            { id: 'vaso', etiqueta: 'Vaso', inicial: 'V', es_objetivo: true, aria_label: 'Vaso' },
+            { id: 'vela', etiqueta: 'Vela', inicial: 'V', es_objetivo: true, aria_label: 'Vela' },
+            { id: 'sapo', etiqueta: 'Sapo', inicial: 'S', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Sapo' }
+          ],
+          respuesta_correcta: { ids: ['vaca', 'vaso', 'vela'] }
+        },
+        {
+          id: 15, etapa: 'etapa_4', titulo: 'Vibrante inicial con R / RR', mecanica: 'intruso_fonologico', nivel: 'apoyo_consolidacion',
+          objetivo: { letra: 'R', variantes_texto: { mayuscula: 'R', imprenta_minuscula: 'r' } },
+          consigna_nino: 'Buscá la palabra que NO empieza con R fuerte.', consigna_terapeuta: 'Vibrante múltiple inicial.',
+          pista: { texto: 'Rana, ratón y reloj empiezan con R; dado empieza con D.', apoyo_articulatorio: 'Vibración suave de la punta lingual.', resaltar_inicial: true },
+          opciones: [
+            { id: 'rana', etiqueta: 'Rana', inicial: 'R', es_objetivo: false, aria_label: 'Rana' },
+            { id: 'raton', etiqueta: 'Ratón', inicial: 'R', es_objetivo: false, aria_label: 'Ratón' },
+            { id: 'reloj', etiqueta: 'Reloj', inicial: 'R', es_objetivo: false, aria_label: 'Reloj' },
+            { id: 'dado', etiqueta: 'Dado', inicial: 'D', es_objetivo: true, aria_label: 'Dado, intruso' }
+          ],
+          respuesta_correcta: { ids: ['dado'] }
+        },
+        {
+          id: 16, etapa: 'etapa_5', titulo: 'Velar oclusiva con K / C', mecanica: 'sonido_inicial', nivel: 'intermedio',
+          objetivo: { letra: 'K', variantes_texto: { mayuscula: 'K', imprenta_minuscula: 'k' } },
+          consigna_nino: 'Elegí las tarjetas que empiezan con el sonido /k/.', consigna_terapeuta: 'Agrupar K y C fuerte (ca/co/cu).',
+          pista: { texto: 'Koala, casa y cama suenan con /k/ al inicio.', apoyo_articulatorio: 'Dorso lingual contra el velo.', resaltar_inicial: true },
+          opciones: [
+            { id: 'koala', etiqueta: 'Koala', inicial: 'K', es_objetivo: true, aria_label: 'Koala' },
+            { id: 'casa', etiqueta: 'Casa', inicial: 'C', es_objetivo: true, aria_label: 'Casa' },
+            { id: 'cama', etiqueta: 'Cama', inicial: 'C', es_objetivo: true, aria_label: 'Cama' },
+            { id: 'sol', etiqueta: 'Sol', inicial: 'S', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Sol' }
+          ],
+          respuesta_correcta: { ids: ['koala', 'casa', 'cama'] }
+        },
+        {
+          id: 17, etapa: 'etapa_5', titulo: 'Velar sonora con G', mecanica: 'sonido_inicial', nivel: 'intermedio',
+          objetivo: { letra: 'G', variantes_texto: { mayuscula: 'G', imprenta_minuscula: 'g' } },
+          consigna_nino: 'Tocá lo que empieza con el sonido /g/.', consigna_terapeuta: 'Evitar ge/gi por cambio fonético.',
+          pista: { texto: 'Gato, gota y gusano empiezan con G.', apoyo_articulatorio: 'Velar sonora suave.', resaltar_inicial: true },
+          opciones: [
+            { id: 'gato', etiqueta: 'Gato', inicial: 'G', es_objetivo: true, aria_label: 'Gato' },
+            { id: 'gota', etiqueta: 'Gota', inicial: 'G', es_objetivo: true, aria_label: 'Gota' },
+            { id: 'gusano', etiqueta: 'Gusano', inicial: 'G', es_objetivo: true, aria_label: 'Gusano' },
+            { id: 'pato', etiqueta: 'Pato', inicial: 'P', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Pato' }
+          ],
+          respuesta_correcta: { ids: ['gato', 'gota', 'gusano'] }
+        },
+        {
+          id: 18, etapa: 'etapa_5', titulo: 'Fricativa velar con J', mecanica: 'intruso_fonologico', nivel: 'intermedio',
+          objetivo: { letra: 'J', variantes_texto: { mayuscula: 'J', imprenta_minuscula: 'j' } },
+          consigna_nino: 'Marcá la tarjeta que NO empieza con J.', consigna_terapeuta: 'Contrastar J con L.',
+          pista: { texto: 'Jirafa, jaula y jugo empiezan con J; lupa con L.', apoyo_articulatorio: 'Aire suave en la garganta.', resaltar_inicial: true },
+          opciones: [
+            { id: 'jirafa', etiqueta: 'Jirafa', inicial: 'J', es_objetivo: false, aria_label: 'Jirafa' },
+            { id: 'jaula', etiqueta: 'Jaula', inicial: 'J', es_objetivo: false, aria_label: 'Jaula' },
+            { id: 'jugo', etiqueta: 'Jugo', inicial: 'J', es_objetivo: false, aria_label: 'Jugo' },
+            { id: 'lupa', etiqueta: 'Lupa', inicial: 'L', es_objetivo: true, aria_label: 'Lupa, intruso' }
+          ],
+          respuesta_correcta: { ids: ['lupa'] }
+        },
+        {
+          id: 19, etapa: 'etapa_5', titulo: 'Palatal nasal con Ñ', mecanica: 'sonido_inicial', nivel: 'apoyo_consolidacion',
+          objetivo: { letra: 'Ñ', variantes_texto: { mayuscula: 'Ñ', imprenta_minuscula: 'ñ' } },
+          consigna_nino: 'Identificá las tarjetas vinculadas al sonido Ñ.', consigna_terapeuta: 'En español es infrecuente a inicio absoluto; usar apoyo lexical.',
+          pista: { texto: 'Ñandú y ñoqui empiezan con Ñ.', apoyo_articulatorio: 'Dorso lingual al paladar con nasalidad.', resaltar_inicial: true },
+          opciones: [
+            { id: 'nandu', etiqueta: 'Ñandú', inicial: 'Ñ', es_objetivo: true, aria_label: 'Ñandú' },
+            { id: 'noqui', etiqueta: 'Ñoqui', inicial: 'Ñ', es_objetivo: true, aria_label: 'Ñoqui' },
+            { id: 'nube', etiqueta: 'Nube', inicial: 'N', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Nube' }
+          ],
+          respuesta_correcta: { ids: ['nandu', 'noqui'] }
+        },
+        {
+          id: 20, etapa: 'etapa_6', titulo: 'Dígrafo CH', mecanica: 'sonido_inicial', nivel: 'intermedio',
+          objetivo: { letra: 'CH', variantes_texto: { mayuscula: 'CH', imprenta_minuscula: 'ch' } },
+          consigna_nino: 'Elegí los dibujos que empiezan con CH.', consigna_terapeuta: 'Africada palatal sorda.',
+          pista: { texto: 'Chau, chocolate y chupete empiezan con CH.', apoyo_articulatorio: 'Explosión breve en el paladar.', resaltar_inicial: true },
+          opciones: [
+            { id: 'chau', etiqueta: 'Chau', inicial: 'CH', es_objetivo: true, aria_label: 'Chau' },
+            { id: 'chocolate', etiqueta: 'Chocolate', inicial: 'CH', es_objetivo: true, aria_label: 'Chocolate' },
+            { id: 'chupete', etiqueta: 'Chupete', inicial: 'CH', es_objetivo: true, aria_label: 'Chupete' },
+            { id: 'taza', etiqueta: 'Taza', inicial: 'T', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Taza' }
+          ],
+          respuesta_correcta: { ids: ['chau', 'chocolate', 'chupete'] }
+        },
+        {
+          id: 21, etapa: 'etapa_6', titulo: 'Yeísmo rioplatense: LL / Y', mecanica: 'emparejamiento_sonido', nivel: 'apoyo_consolidacion',
+          objetivo: { letra: 'LL', variantes_texto: { mayuscula: 'LL', imprenta_minuscula: 'll' } },
+          consigna_nino: 'Agrupá las tarjetas con LL frente a otras letras.', consigna_terapeuta: 'En el Río de la Plata LL y Y comparten sonido /ʃ/ o /ʒ/.',
+          pista: { texto: 'Llave y lluvia usan LL; yate usa Y.', apoyo_articulatorio: 'En sesión se trabaja la ortografía junto al sonido.', resaltar_inicial: true },
+          opciones: [
+            { id: 'llave', etiqueta: 'Llave', inicial: 'L', es_objetivo: true, aria_label: 'Llave' },
+            { id: 'lluvia', etiqueta: 'Lluvia', inicial: 'L', es_objetivo: true, aria_label: 'Lluvia' },
+            { id: 'yate', etiqueta: 'Yate', inicial: 'Y', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Yate' },
+            { id: 'luna', etiqueta: 'Luna', inicial: 'L', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Luna' }
+          ],
+          respuesta_correcta: { ids: ['llave', 'lluvia'] }
+        },
+        {
+          id: 22, etapa: 'etapa_6', titulo: 'H muda (conciencia ortográfica)', mecanica: 'sonido_inicial', nivel: 'apoyo_consolidacion',
+          objetivo: { letra: 'H', variantes_texto: { mayuscula: 'H', imprenta_minuscula: 'h' } },
+          consigna_nino: 'Tocá las palabras que llevan H muda al inicio.', consigna_terapeuta: 'Explicitar que la H no tiene sonido propio: el sonido inicial audible es el de la vocal siguiente.',
+          pista: { texto: 'Helado, hoja y hueso tienen H muda (suenan /e/, /o/, /u/).', apoyo_articulatorio: 'Sin aire ni vibración propia.', resaltar_inicial: true },
+          opciones: [
+            { id: 'helado', etiqueta: 'Helado', inicial: 'H', es_objetivo: true, aria_label: 'Helado, H muda' },
+            { id: 'hoja', etiqueta: 'Hoja', inicial: 'H', es_objetivo: true, aria_label: 'Hoja, H muda' },
+            { id: 'hueso', etiqueta: 'Hueso', inicial: 'H', es_objetivo: true, aria_label: 'Hueso, H muda' },
+            { id: 'mesa', etiqueta: 'Mesa', inicial: 'M', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Mesa' }
+          ],
+          respuesta_correcta: { ids: ['helado', 'hoja', 'hueso'] }
+        },
+        {
+          id: 23, etapa: 'etapa_6', titulo: 'Seseo rioplatense: Z / C / S', mecanica: 'intruso_fonologico', nivel: 'apoyo_consolidacion',
+          objetivo: { letra: 'Z', variantes_texto: { mayuscula: 'Z', imprenta_minuscula: 'z' } },
+          consigna_nino: 'Identificá cuál NO es una palabra con Z inicial.', consigna_terapeuta: 'Seseo en es-AR: Z suena como S; usar discriminación léxica.',
+          pista: { texto: 'Zapato, zorro y zoo empiezan con Z; sol empieza con S.', apoyo_articulatorio: 'Mismo sonido /s/ en el Río de la Plata.', resaltar_inicial: true },
+          opciones: [
+            { id: 'zapato', etiqueta: 'Zapato', inicial: 'Z', es_objetivo: false, aria_label: 'Zapato' },
+            { id: 'zorro', etiqueta: 'Zorro', inicial: 'Z', es_objetivo: false, aria_label: 'Zorro' },
+            { id: 'zoo', etiqueta: 'Zoo', inicial: 'Z', es_objetivo: false, aria_label: 'Zoo' },
+            { id: 'sol', etiqueta: 'Sol', inicial: 'S', es_objetivo: true, aria_label: 'Sol, intruso' }
+          ],
+          respuesta_correcta: { ids: ['sol'] }
+        },
+        {
+          id: 24, etapa: 'etapa_6', titulo: 'Grafías complementarias: Q, X, W', mecanica: 'sonido_inicial', nivel: 'apoyo_consolidacion',
+          objetivo: { letra: 'Q', variantes_texto: { mayuscula: 'Q', imprenta_minuscula: 'q' } },
+          consigna_nino: 'Tocá las tarjetas de baja frecuencia en español.', consigna_terapeuta: 'Q (queso), X (xilófono) y W (wifi) para cierre de repertorio.',
+          pista: { texto: 'Queso (/k/), xilófono (/s/ o /ks/) y wifi (/w/).', apoyo_articulatorio: 'Revisión de letras poco frecuentes.', resaltar_inicial: true },
+          opciones: [
+            { id: 'queso', etiqueta: 'Queso', inicial: 'Q', es_objetivo: true, aria_label: 'Queso' },
+            { id: 'xilofono', etiqueta: 'Xilófono', inicial: 'X', es_objetivo: true, aria_label: 'Xilófono' },
+            { id: 'wifi', etiqueta: 'Wifi', inicial: 'W', es_objetivo: true, aria_label: 'Wifi' },
+            { id: 'pera', etiqueta: 'Pera', inicial: 'P', es_objetivo: false, es_distractor_apoyo: true, aria_label: 'Pera' }
+          ],
+          respuesta_correcta: { ids: ['queso', 'xilofono', 'wifi'] }
+        }
+      ]
+    };
+
+    const SIMPLE_SVG = {
+      avion: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 58h56l16-14-14-6-18 8-22-22-10 4 12 22-20 10z" fill="#B8A1D9" fill-opacity="0.5"/></svg>`,
+      arana: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linecap="round"><circle cx="50" cy="54" r="18" fill="#6B4E9B" fill-opacity="0.28"/><path d="M32 46L16 34M32 56L14 60M36 66L22 80M68 46l16-12M68 56l18 4M64 66l14 14"/></svg>`,
+      arbol: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linejoin="round"><rect x="42" y="60" width="16" height="26" rx="5" fill="#D8C3A5"/><circle cx="50" cy="42" r="24" fill="#B8A1D9" fill-opacity="0.6"/></svg>`,
+      oso: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><circle cx="28" cy="30" r="11" fill="#D8C3A5"/><circle cx="72" cy="30" r="11" fill="#D8C3A5"/><circle cx="50" cy="56" r="26" fill="#D8C3A5" fill-opacity="0.8"/><circle cx="41" cy="51" r="3" fill="#2D2A32"/><circle cx="59" cy="51" r="3" fill="#2D2A32"/></svg>`,
+      elefante: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linecap="round"><ellipse cx="26" cy="48" rx="14" ry="20" fill="#B8A1D9" fill-opacity="0.55"/><ellipse cx="74" cy="48" rx="14" ry="20" fill="#B8A1D9" fill-opacity="0.55"/><rect x="34" y="28" width="32" height="44" rx="16" fill="#B8A1D9" fill-opacity="0.35"/><path d="M50 52v24c0 8 14 10 18 4" stroke="#6B4E9B" stroke-width="6"/></svg>`,
+      escalera: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="5" stroke-linecap="round"><path d="M30 18v64M70 18v64M30 34h40M30 52h40M30 70h40" stroke="#6B4E9B"/></svg>`,
+      estrella: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linejoin="round"><polygon points="50,14 61,38 87,41 67,58 73,84 50,70 27,84 33,58 13,41 39,38" fill="#D8C3A5" fill-opacity="0.85"/></svg>`,
+      iman: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linejoin="round"><path d="M24 24v28a26 26 0 0 0 52 0V24H60v28a10 10 0 0 1-20 0V24H24z" fill="#6B4E9B" fill-opacity="0.35"/></svg>`,
+      ola: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#6B4E9B" stroke-width="6" stroke-linecap="round"><path d="M16 58c12-20 24-20 34 0s22 20 34 0"/></svg>`,
+      ojo: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M14 50q36-32 72 0-36 32-72 0z" fill="#F8F6F2"/><circle cx="50" cy="50" r="12" fill="#6B4E9B" fill-opacity="0.45"/></svg>`,
+      uva: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4"><circle cx="40" cy="46" r="10" fill="#B8A1D9"/><circle cx="60" cy="46" r="10" fill="#B8A1D9"/><circle cx="50" cy="64" r="10" fill="#6B4E9B" fill-opacity="0.45"/><path d="M50 36V22" stroke="#6B4E9B" stroke-width="5"/></svg>`,
+      unicornio: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linejoin="round"><polygon points="50,12 42,36 58,36" fill="#D8C3A5"/><circle cx="50" cy="58" r="24" fill="#B8A1D9" fill-opacity="0.45"/></svg>`,
+      isla: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M18 68c22-24 42-24 64 0H18z" fill="#D8C3A5"/><path d="M50 48V24" stroke="#6B4E9B" stroke-width="5"/></svg>`,
+      mesa: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linecap="round"><rect x="16" y="38" width="68" height="14" rx="5" fill="#D8C3A5"/><path d="M24 52v30M76 52v30"/></svg>`,
+      mono: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><circle cx="23" cy="52" r="10" fill="#D8C3A5"/><circle cx="77" cy="52" r="10" fill="#D8C3A5"/><circle cx="50" cy="52" r="24" fill="#D8C3A5" fill-opacity="0.85"/></svg>`,
+      mariposa: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><ellipse cx="32" cy="42" rx="18" ry="15" fill="#B8A1D9" fill-opacity="0.65"/><ellipse cx="68" cy="42" rx="18" ry="15" fill="#B8A1D9" fill-opacity="0.65"/><rect x="46" y="26" width="8" height="52" rx="4" fill="#6B4E9B"/></svg>`,
+      sol: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linecap="round"><circle cx="50" cy="50" r="20" fill="#D8C3A5"/><path d="M50 12v10M50 78v10M12 50h10M78 50h10" stroke="#6B4E9B"/></svg>`,
+      pelota: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><circle cx="50" cy="50" r="30" fill="#F8F6F2"/><circle cx="50" cy="50" r="10" fill="#6B4E9B" fill-opacity="0.45"/></svg>`,
+      pato: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><ellipse cx="55" cy="64" rx="24" ry="15" fill="#D8C3A5"/><circle cx="36" cy="40" r="14" fill="#D8C3A5"/></svg>`,
+      pera: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M50 24c8 0 10 10 12 18 5 8 14 14 14 26 0 12-11 18-26 18s-26-6-26-18c0-12 9-18 14-26 2-8 4-18 12-18z" fill="#B8A1D9" fill-opacity="0.5"/></svg>`,
+      barco: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linejoin="round"><path d="M18 62h64l-10 16H28L18 62z" fill="#D8C3A5"/><polygon points="50,22 50,58 76,58" fill="#B8A1D9" fill-opacity="0.5"/></svg>`,
+      balon: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><circle cx="50" cy="44" r="24" fill="#B8A1D9" fill-opacity="0.55"/><path d="M50 68v18" stroke="#6B4E9B"/></svg>`,
+      banana: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#D8C3A5" stroke-width="12" stroke-linecap="round"><path d="M24 70c26 4 46-14 52-46"/></svg>`,
+      dado: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><rect x="24" y="24" width="52" height="52" rx="12" fill="#F8F6F2" stroke="#6B4E9B"/><circle cx="50" cy="50" r="5" fill="#6B4E9B"/></svg>`,
+      sapo: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><circle cx="34" cy="34" r="9" fill="#B8A1D9"/><circle cx="66" cy="34" r="9" fill="#B8A1D9"/><ellipse cx="50" cy="62" rx="30" ry="18" fill="#B8A1D9" fill-opacity="0.45"/></svg>`,
+      silla: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><rect x="28" y="18" width="44" height="28" rx="6" fill="#B8A1D9" fill-opacity="0.35"/><rect x="24" y="46" width="52" height="10" rx="4" fill="#D8C3A5"/><path d="M28 56v28M72 56v28"/></svg>`,
+      sandia: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M18 38c0 28 14 44 32 44s32-16 32-44H18z" fill="#B8A1D9" fill-opacity="0.5"/></svg>`,
+      lapiz: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M68 20l14 14-42 42-18 4 4-18 42-42z" fill="#D8C3A5"/></svg>`,
+      luna: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M64 24a28 28 0 1 0 14 48 24 24 0 0 1-14-48z" fill="#D8C3A5"/></svg>`,
+      lupa: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#6B4E9B" stroke-width="5" stroke-linecap="round"><circle cx="43" cy="43" r="22" fill="#B8A1D9" fill-opacity="0.25"/><path d="M59 59l23 23" stroke="#2D2A32"/></svg>`,
+      loro: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><ellipse cx="54" cy="52" rx="20" ry="28" fill="#6B4E9B" fill-opacity="0.3"/><polygon points="34,42 18,48 34,54" fill="#D8C3A5"/></svg>`,
+      rana: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><circle cx="36" cy="36" r="8" fill="#D8C3A5"/><circle cx="64" cy="36" r="8" fill="#D8C3A5"/><ellipse cx="50" cy="60" rx="26" ry="16" fill="#D8C3A5" fill-opacity="0.75"/></svg>`,
+      taza: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><rect x="22" y="38" width="48" height="38" rx="10" fill="#F8F6F2"/><path d="M70 46h8a10 10 0 0 1 0 20h-8" stroke="#6B4E9B"/></svg>`,
+      tortuga: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M22 64a28 24 0 0 1 56 0H22z" fill="#B8A1D9" fill-opacity="0.55"/><circle cx="82" cy="58" r="8" fill="#D8C3A5"/></svg>`,
+      tren: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><rect x="22" y="28" width="56" height="40" rx="10" fill="#6B4E9B" fill-opacity="0.28"/><circle cx="36" cy="74" r="7" fill="#D8C3A5"/><circle cx="64" cy="74" r="7" fill="#D8C3A5"/></svg>`,
+      dinosaurio: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linejoin="round"><path d="M22 72V44l18-16h18v18H44v26H22z" fill="#B8A1D9" fill-opacity="0.5"/></svg>`,
+      dedo: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><rect x="38" y="20" width="24" height="58" rx="12" fill="#D8C3A5"/></svg>`,
+      nube: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M26 68h48a14 14 0 0 0 0-28 18 18 0 0 0-35-6A14 14 0 0 0 26 68z" fill="#B8A1D9" fill-opacity="0.35"/></svg>`,
+      nido: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M20 50c0 20 14 30 30 30s30-10 30-30H20z" fill="#D8C3A5"/><circle cx="42" cy="46" r="7" fill="#F8F6F2"/><circle cx="58" cy="46" r="7" fill="#F8F6F2"/></svg>`,
+      nariz: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#6B4E9B" stroke-width="5" stroke-linecap="round"><path d="M50 24v36c0 10-14 14-18 8M50 60c0 10 14 14 18 8"/></svg>`,
+      foca: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><ellipse cx="50" cy="54" rx="28" ry="18" fill="#B8A1D9" fill-opacity="0.45"/><circle cx="68" cy="42" r="12" fill="#B8A1D9" fill-opacity="0.6"/></svg>`,
+      flor: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4"><circle cx="50" cy="28" r="12" fill="#B8A1D9"/><circle cx="70" cy="44" r="12" fill="#B8A1D9"/><circle cx="30" cy="44" r="12" fill="#B8A1D9"/><circle cx="50" cy="46" r="10" fill="#D8C3A5"/><path d="M50 56v30" stroke="#6B4E9B" stroke-width="5"/></svg>`,
+      fuego: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M50 16c18 20 26 36 26 50a26 26 0 0 1-52 0c0-14 10-28 26-50z" fill="#D8C3A5"/></svg>`,
+      vaca: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><rect x="24" y="28" width="52" height="48" rx="16" fill="#F8F6F2"/><circle cx="38" cy="50" r="8" fill="#2D2A32"/><circle cx="62" cy="60" r="7" fill="#2D2A32"/></svg>`,
+      vaso: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><polygon points="28,24 72,24 64,78 36,78" fill="#B8A1D9" fill-opacity="0.3"/></svg>`,
+      vela: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><rect x="40" y="38" width="20" height="44" rx="5" fill="#D8C3A5"/><path d="M50 16c7 8 7 16 0 20-7-4-7-12 0-20z" fill="#6B4E9B" fill-opacity="0.5"/></svg>`,
+      raton: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><circle cx="34" cy="36" r="10" fill="#B8A1D9"/><circle cx="66" cy="36" r="10" fill="#B8A1D9"/><ellipse cx="50" cy="58" rx="22" ry="18" fill="#B8A1D9" fill-opacity="0.45"/></svg>`,
+      reloj: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><circle cx="50" cy="52" r="28" fill="#F8F6F2" stroke="#6B4E9B"/><path d="M50 36v16l12 8" stroke-linecap="round"/></svg>`,
+      koala: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><circle cx="24" cy="44" r="12" fill="#B8A1D9"/><circle cx="76" cy="44" r="12" fill="#B8A1D9"/><circle cx="50" cy="54" r="24" fill="#B8A1D9" fill-opacity="0.45"/></svg>`,
+      casa: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linejoin="round"><polygon points="18,48 50,20 82,48" fill="#6B4E9B" fill-opacity="0.35"/><rect x="26" y="48" width="48" height="32" fill="#D8C3A5"/></svg>`,
+      cama: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><rect x="16" y="46" width="68" height="22" rx="6" fill="#B8A1D9" fill-opacity="0.45"/><path d="M16 32v48M84 54v26"/></svg>`,
+      gato: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linejoin="round"><polygon points="24,44 30,20 44,36" fill="#D8C3A5"/><polygon points="76,44 70,20 56,36" fill="#D8C3A5"/><circle cx="50" cy="56" r="24" fill="#D8C3A5" fill-opacity="0.6"/></svg>`,
+      gota: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M50 18c18 22 24 34 24 44a24 24 0 0 1-48 0c0-10 6-22 24-44z" fill="#B8A1D9" fill-opacity="0.65"/></svg>`,
+      gusano: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><circle cx="28" cy="58" r="11" fill="#B8A1D9"/><circle cx="48" cy="50" r="11" fill="#B8A1D9" fill-opacity="0.7"/><circle cx="68" cy="58" r="11" fill="#B8A1D9"/></svg>`,
+      jirafa: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><rect x="44" y="20" width="14" height="60" rx="7" fill="#D8C3A5"/><rect x="30" y="62" width="42" height="18" rx="8" fill="#D8C3A5"/></svg>`,
+      jaula: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#6B4E9B" stroke-width="4.5"><rect x="24" y="22" width="52" height="56" rx="10"/><path d="M38 22v56M50 22v56M62 22v56"/></svg>`,
+      jugo: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><rect x="30" y="34" width="40" height="46" rx="8" fill="#D8C3A5"/><path d="M56 34l10-18h10" stroke="#6B4E9B"/></svg>`,
+      nandu: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><ellipse cx="44" cy="58" rx="22" ry="16" fill="#D8C3A5"/><path d="M62 50l10-24h10"/></svg>`,
+      noqui: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><ellipse cx="50" cy="52" rx="28" ry="18" fill="#D8C3A5"/><path d="M34 46h32M38 56h24" stroke="#6B4E9B"/></svg>`,
+      chau: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linecap="round"><path d="M36 68V34M48 64V26M60 66V32M72 70V42" stroke="#6B4E9B" stroke-width="6"/></svg>`,
+      chocolate: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><rect x="24" y="22" width="52" height="56" rx="8" fill="#D8C3A5"/><path d="M50 22v56M24 48h52"/></svg>`,
+      chupete: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><circle cx="50" cy="56" r="18" fill="#B8A1D9"/><rect x="28" y="34" width="44" height="10" rx="5" fill="#6B4E9B"/></svg>`,
+      llave: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#6B4E9B" stroke-width="5"><circle cx="32" cy="50" r="14"/><path d="M46 50h34M68 50v14M78 50v10" stroke="#2D2A32"/></svg>`,
+      lluvia: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#6B4E9B" stroke-width="4.5" stroke-linecap="round"><path d="M26 48h48a12 12 0 0 0 0-24 16 16 0 0 0-31-5A12 12 0 0 0 26 48z" fill="#B8A1D9" fill-opacity="0.35"/><path d="M36 60l-6 18M52 60l-6 18M68 60l-6 18"/></svg>`,
+      yate: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M16 64h68l-8 14H24l-8-14z" fill="#F8F6F2"/><polygon points="48,22 48,60 72,60" fill="#B8A1D9" fill-opacity="0.5"/></svg>`,
+      helado: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><polygon points="32,48 68,48 50,86" fill="#D8C3A5"/><circle cx="50" cy="36" r="20" fill="#B8A1D9"/></svg>`,
+      hoja: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M22 70C24 34 52 20 80 20c0 28-14 56-50 58" fill="#B8A1D9" fill-opacity="0.55"/></svg>`,
+      hueso: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M28 40a10 10 0 1 1 8-12l28 0a10 10 0 1 1 8 12 10 10 0 1 1-8 12l-28 0a10 10 0 1 1-8-12z" fill="#F8F6F2"/></svg>`,
+      zapato: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><path d="M18 68h64v-8c-16 0-26-8-30-22H34l-16 30z" fill="#D8C3A5"/></svg>`,
+      zorro: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linejoin="round"><polygon points="20,40 50,82 80,40 66,24 50,38 34,24" fill="#D8C3A5"/></svg>`,
+      zoo: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#6B4E9B" stroke-width="4.5"><rect x="20" y="24" width="60" height="52" rx="10"/><path d="M36 24v52M52 24v52M68 24v52"/></svg>`,
+      queso: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5" stroke-linejoin="round"><polygon points="16,72 84,72 64,26 16,52" fill="#D8C3A5"/><circle cx="42" cy="58" r="5" fill="#F8F6F2"/><circle cx="62" cy="60" r="4" fill="#F8F6F2"/></svg>`,
+      xilofono: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#2D2A32" stroke-width="4.5"><rect x="20" y="34" width="12" height="36" rx="4" fill="#6B4E9B" fill-opacity="0.4"/><rect x="37" y="38" width="12" height="32" rx="4" fill="#B8A1D9"/><rect x="54" y="42" width="12" height="28" rx="4" fill="#D8C3A5"/><rect x="71" y="46" width="12" height="24" rx="4" fill="#6B4E9B" fill-opacity="0.25"/></svg>`,
+      wifi: `<svg viewBox="0 0 100 100" class="w-20 h-20" fill="none" stroke="#6B4E9B" stroke-width="5" stroke-linecap="round"><path d="M20 46a44 44 0 0 1 60 0M32 60a28 28 0 0 1 36 0"/><circle cx="50" cy="74" r="5" fill="#2D2A32"/></svg>`
+    };
+
+    const state = {
+      dataset: JSON.parse(JSON.stringify(INITIAL_DATASET)),
+      activeView: 'child',
+      modalOpen: false,
+      stageFilter: 'todas',
+      levelFilter: 'todas',
+      roundIndex: 0,
+      showCompletion: false,
+      showAnswers: false,
+      autoHint: false,
+      hideDistractors: false,
+      lowercaseMode: false,
+      hintManualOpen: false,
+      noteDraft: '',
+      tts: {
+        supported: typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined',
+        enabled: true,
+        readCardsOnClick: true,
+        rate: 0.92,
+        selectedVoiceURI: '',
+        voices: [],
+        lastError: ''
+      },
+      selectedByRound: {},
+      matchesByRound: {},
+      activeMatchId: null,
+      attemptsByRound: {},
+      hintUsedByRound: {},
+      audioUsedByRound: {},
+      completedByRound: {},
+      sessionLogs: []
+    };
+
+    const el = {
+      ttsFallbackBanner: document.getElementById('tts-fallback-banner'),
+      ttsFallbackText: document.getElementById('tts-fallback-text'),
+      tabChild: document.getElementById('tab-view-child'),
+      tabTherapist: document.getElementById('tab-view-therapist'),
+      viewChild: document.getElementById('view-child'),
+      viewTherapist: document.getElementById('view-therapist'),
+      btnOpenModal: document.getElementById('btn-open-modal'),
+      btnCloseModal: document.getElementById('btn-close-modal'),
+      therapistModal: document.getElementById('therapist-modal'),
+      therapistControlsMount: document.getElementById('therapist-controls-mount'),
+      therapistModalMount: document.getElementById('therapist-modal-mount'),
+      therapistTemplate: document.getElementById('therapist-controls-template'),
+      btnBackToChild: document.getElementById('btn-back-to-child'),
+      childRoundBadge: document.getElementById('child-round-badge'),
+      childStageBadge: document.getElementById('child-stage-badge'),
+      childLevelBadge: document.getElementById('child-level-badge'),
+      childRoundTitle: document.getElementById('child-round-title'),
+      childRoundSubtitle: document.getElementById('child-round-subtitle'),
+      childProgressBar: document.getElementById('child-progress-bar'),
+      btnPrevRound: document.getElementById('btn-prev-round'),
+      btnNextRound: document.getElementById('btn-next-round'),
+      childRoundView: document.getElementById('child-round-view'),
+      childCompletionView: document.getElementById('child-completion-view'),
+      childCompletionText: document.getElementById('child-completion-text'),
+      btnPlayAgain: document.getElementById('btn-play-again'),
+      childTargetLetter: document.getElementById('child-target-letter'),
+      childInstruction: document.getElementById('child-instruction'),
+      btnTtsInstruction: document.getElementById('btn-tts-instruction'),
+      btnTtsHint: document.getElementById('btn-tts-hint'),
+      childStatusMsg: document.getElementById('child-status-msg'),
+      btnChildHint: document.getElementById('btn-child-hint'),
+      btnChildCheck: document.getElementById('btn-child-check'),
+      childHintPanel: document.getElementById('child-hint-panel'),
+      childHintText: document.getElementById('child-hint-text'),
+      childHintArticulatory: document.getElementById('child-hint-articulatory'),
+      childCardsGrid: document.getElementById('child-cards-grid'),
+      childMatchingZone: document.getElementById('child-matching-zone'),
+      childMatchWords: document.getElementById('child-match-words'),
+      childMatchTargets: document.getElementById('child-match-targets')
+    };
+
+    function scoreVoice(voice) {
+      const lang = (voice.lang || '').toLowerCase();
+      const name = (voice.name || '').toLowerCase();
+      if (lang.startsWith('es-ar') || name.includes('argentina')) return 0;
+      if (lang.startsWith('es-uy') || name.includes('uruguay')) return 1;
+      if (lang.includes('419') || name.includes('latino') || name.includes('rioplat')) return 2;
+      if (lang.startsWith('es-mx')) return 3;
+      if (lang.startsWith('es-es')) return 4;
+      if (lang.startsWith('es')) return 5;
+      return 99;
+    }
+
+    function refreshVoices() {
+      if (!state.tts.supported) return;
+      try {
+        const raw = window.speechSynthesis.getVoices() || [];
+        const spanish = raw.filter((v) => (v.lang || '').toLowerCase().startsWith('es')).sort((a, b) => scoreVoice(a) - scoreVoice(b) || a.name.localeCompare(b.name));
+        state.tts.voices = spanish.length ? spanish : raw;
+        if (!state.tts.selectedVoiceURI && state.tts.voices.length) {
+          state.tts.selectedVoiceURI = state.tts.voices[0].voiceURI || state.tts.voices[0].name;
+        }
+      } catch (_err) {
+        state.tts.voices = [];
+      }
+    }
+
+    function stopSpeech() {
+      if (!state.tts.supported) return;
+      try { window.speechSynthesis.cancel(); } catch (_err) {}
+    }
+
+    function getActiveVoice() {
+      if (!state.tts.voices.length) return null;
+      return state.tts.voices.find((v) => (v.voiceURI || v.name) === state.tts.selectedVoiceURI) || state.tts.voices[0];
+    }
+
+    function renderTtsFallback() {
+      if (!state.tts.supported) {
+        el.ttsFallbackBanner.classList.remove('hidden');
+        el.ttsFallbackText.textContent = 'Este navegador no admite lectura en voz alta; las consignas y pistas visuales siguen activas.';
+        return;
+      }
+      if (!state.tts.voices.length) {
+        el.ttsFallbackBanner.classList.remove('hidden');
+        el.ttsFallbackText.textContent = 'No se detectaron voces instaladas aún; se usará la síntesis predeterminada en español rioplatense.';
+        return;
+      }
+      el.ttsFallbackBanner.classList.add('hidden');
+    }
+
+    function speakText(text, options = {}) {
+      const round = getCurrentRound();
+      if (!text) return false;
+      if (!state.tts.enabled && !options.forceTest) {
+        el.childStatusMsg.textContent = 'La lectura en voz alta está desactivada en Modo Terapeuta.';
+        return false;
+      }
+      if (!state.tts.supported) {
+        renderTtsFallback();
+        return false;
+      }
+      try {
+        stopSpeech();
+        const u = new SpeechSynthesisUtterance(text);
+        const v = getActiveVoice();
+        if (v) { u.voice = v; u.lang = v.lang || 'es-AR'; } else { u.lang = 'es-AR'; }
+        u.rate = Math.min(1.1, Math.max(0.8, Number(state.tts.rate) || 0.92));
+        u.pitch = 1.0;
+        u.onerror = () => renderTtsFallback();
+        window.speechSynthesis.speak(u);
+        if (round && options.trackUsage !== false) state.audioUsedByRound[round.id] = true;
+        return true;
+      } catch (_err) {
+        renderTtsFallback();
+        return false;
+      }
+    }
+
+    function getFilteredRounds() {
+      return (state.dataset.rondas || []).filter((r) => {
+        const stageOk = state.stageFilter === 'todas' || r.etapa === state.stageFilter;
+        const levelOk = state.levelFilter === 'todas' || r.nivel === state.levelFilter;
+        return stageOk && levelOk;
+      });
+    }
+
+    function getCurrentRound() {
+      const list = getFilteredRounds();
+      if (!list.length) return null;
+      if (state.roundIndex >= list.length) state.roundIndex = 0;
+      return list[state.roundIndex];
+    }
+
+    function getStageMeta(stageId) {
+      return STAGES.find((s) => s.id === stageId) || STAGES[0];
+    }
+
+    function getRoundOptions(round) {
+      const opts = round.opciones || [];
+      if (!state.hideDistractors || round.mecanica === 'emparejamiento_sonido') return opts;
+      const filtered = opts.filter((o) => !o.es_distractor_apoyo && (round.mecanica !== 'intruso_fonologico' || o.es_objetivo));
+      return filtered.length ? filtered : opts;
+    }
+
+    function formatLetter(round) {
+      const v = round.objetivo?.variantes_texto || {};
+      return state.lowercaseMode ? (v.imprenta_minuscula || round.objetivo.letra.toLowerCase()) : (v.mayuscula || round.objetivo.letra);
+    }
+
+    function formatLabel(label) {
+      return state.lowercaseMode ? label.toLowerCase() : label.toUpperCase();
+    }
+
+    function setActiveView(view) {
+      state.activeView = view;
+      const isChild = view === 'child';
+      el.viewChild.classList.toggle('hidden', !isChild);
+      el.viewTherapist.classList.toggle('hidden', isChild);
+      el.tabChild.setAttribute('aria-selected', String(isChild));
+      el.tabTherapist.setAttribute('aria-selected', String(!isChild));
+      el.tabChild.className = `touch-target px-4 py-2 rounded-xl text-sm font-titulo font-bold ${isChild ? 'bg-[#6B4E9B] text-white' : 'text-[#2D2A32] hover:bg-[#F8F6F2]'}`;
+      el.tabTherapist.className = `touch-target px-4 py-2 rounded-xl text-sm font-titulo font-bold ${!isChild ? 'bg-[#6B4E9B] text-white' : 'text-[#2D2A32] hover:bg-[#F8F6F2]'}`;
+      syncTherapistContainers();
+    }
+
+    function setModalOpen(open) {
+      state.modalOpen = open;
+      el.therapistModal.classList.toggle('hidden', !open);
+      syncTherapistContainers();
+    }
+
+    function mountTherapistControls(container) {
+      container.innerHTML = '';
+      const frag = el.therapistTemplate.content.cloneNode(true);
+      container.appendChild(frag);
+
+      const round = getCurrentRound();
+      const list = getFilteredRounds();
+
+      const stageSelect = container.querySelector('.t-stage-select');
+      stageSelect.innerHTML = `<option value="todas" ${state.stageFilter === 'todas' ? 'selected' : ''}>Todas las etapas (1 a 6)</option>` +
+        STAGES.map((s) => `<option value="${s.id}" ${state.stageFilter === s.id ? 'selected' : ''}>${s.label}</option>`).join('');
+      stageSelect.addEventListener('change', (e) => {
+        stopSpeech();
+        state.stageFilter = e.target.value;
+        state.roundIndex = 0;
+        state.showCompletion = false;
+        render();
+      });
+
+      container.querySelectorAll('.t-filter-btn').forEach((btn) => {
+        const active = btn.getAttribute('data-filter') === state.levelFilter;
+        btn.className = `t-filter-btn px-3 py-2 rounded-xl text-xs font-titulo font-bold border ${active ? 'bg-[#6B4E9B] text-white border-[#6B4E9B]' : 'bg-[#F8F6F2] text-[#2D2A32] border-[#D8C3A5]'}`;
+        btn.addEventListener('click', () => {
+          state.levelFilter = btn.getAttribute('data-filter');
+          state.roundIndex = 0;
+          state.showCompletion = false;
+          render();
+        });
+      });
+
+      const select = container.querySelector('.t-round-select');
+      select.innerHTML = list.length
+        ? list.map((r, idx) => `<option value="${idx}" ${idx === state.roundIndex ? 'selected' : ''}>Ronda ${r.id} · ${r.objetivo.letra} — ${r.titulo}</option>`).join('')
+        : '<option value="">Sin rondas para este filtro</option>';
+      select.addEventListener('change', (e) => {
+        stopSpeech();
+        state.roundIndex = Number(e.target.value) || 0;
+        state.showCompletion = false;
+        state.hintManualOpen = false;
+        render();
+      });
+
+      const ttsStatus = container.querySelector('.t-tts-status');
+      ttsStatus.textContent = !state.tts.supported ? 'No compatible' : (state.tts.enabled ? 'Activa' : 'Apagada');
+
+      const tTtsEnabled = container.querySelector('.t-toggle-tts-enabled');
+      const tTtsCards = container.querySelector('.t-toggle-tts-cards');
+      const tVoiceSelect = container.querySelector('.t-tts-voice-select');
+      const tRate = container.querySelector('.t-tts-rate');
+      const tRateValue = container.querySelector('.t-tts-rate-value');
+
+      tTtsEnabled.checked = state.tts.enabled;
+      tTtsEnabled.disabled = !state.tts.supported;
+      tTtsCards.checked = state.tts.readCardsOnClick;
+      tTtsCards.disabled = !state.tts.supported || !state.tts.enabled;
+      tRate.value = String(state.tts.rate);
+      tRate.disabled = !state.tts.supported || !state.tts.enabled;
+      tRateValue.textContent = `${Number(state.tts.rate).toFixed(2)}x`;
+
+      tVoiceSelect.innerHTML = state.tts.voices.length
+        ? state.tts.voices.map((v) => `<option value="${v.voiceURI || v.name}" ${(v.voiceURI || v.name) === state.tts.selectedVoiceURI ? 'selected' : ''}>${v.name} (${v.lang})</option>`).join('')
+        : '<option value="">Voz predeterminada es-AR</option>';
+      tVoiceSelect.disabled = !state.tts.supported || !state.tts.enabled;
+
+      tTtsEnabled.addEventListener('change', (e) => { state.tts.enabled = e.target.checked; if (!state.tts.enabled) stopSpeech(); render(); });
+      tTtsCards.addEventListener('change', (e) => { state.tts.readCardsOnClick = e.target.checked; render(); });
+      tVoiceSelect.addEventListener('change', (e) => { state.tts.selectedVoiceURI = e.target.value; });
+      tRate.addEventListener('input', (e) => { state.tts.rate = Number(e.target.value); tRateValue.textContent = `${state.tts.rate.toFixed(2)}x`; });
+
+      container.querySelector('.t-tts-test').addEventListener('click', () => {
+        const sample = round ? `${round.consigna_nino} ${round.pista?.texto || ''}` : 'Hola, probamos la lectura en voz alta.';
+        speakText(sample, { forceTest: true, trackUsage: false });
+      });
+      container.querySelector('.t-tts-stop').addEventListener('click', stopSpeech);
+
+      const tAnswers = container.querySelector('.t-toggle-answers');
+      const tAutoHint = container.querySelector('.t-toggle-auto-hint');
+      const tHideDist = container.querySelector('.t-toggle-hide-distractors');
+      const tCase = container.querySelector('.t-toggle-case');
+
+      tAnswers.checked = state.showAnswers;
+      tAutoHint.checked = state.autoHint;
+      tHideDist.checked = state.hideDistractors;
+      tCase.checked = state.lowercaseMode;
+
+      tAnswers.addEventListener('change', (e) => { state.showAnswers = e.target.checked; render(); });
+      tAutoHint.addEventListener('change', (e) => { state.autoHint = e.target.checked; render(); });
+      tHideDist.addEventListener('change', (e) => { state.hideDistractors = e.target.checked; render(); });
+      tCase.addEventListener('change', (e) => { state.lowercaseMode = e.target.checked; render(); });
+
+      container.querySelector('.t-reset-round').addEventListener('click', () => {
+        if (!round) return;
+        stopSpeech();
+        delete state.selectedByRound[round.id];
+        delete state.matchesByRound[round.id];
+        delete state.completedByRound[round.id];
+        delete state.audioUsedByRound[round.id];
+        state.activeMatchId = null;
+        state.hintManualOpen = false;
+        el.childStatusMsg.textContent = 'Ronda reiniciada.';
+        render();
+      });
+
+      container.querySelector('.t-cue').textContent = round?.consigna_terapeuta || 'Sin consigna adicional.';
+      container.querySelector('.t-stage-rationale').textContent = round ? getStageMeta(round.etapa).rationale : '';
+
+      const noteInput = container.querySelector('.t-note-input');
+      noteInput.value = state.noteDraft;
+      noteInput.addEventListener('input', (e) => { state.noteDraft = e.target.value; });
+
+      container.querySelector('.t-log-count').textContent = `${state.sessionLogs.length} registros`;
+      container.querySelector('.t-log-list').innerHTML = state.sessionLogs.length
+        ? state.sessionLogs.slice().reverse().map((item) => `
+          <div class="rounded-xl bg-[#F8F6F2] border border-[#D8C3A5]/70 p-2 space-y-0.5">
+            <div class="flex justify-between font-titulo font-bold"><span>R${item.ronda_id} · ${item.etapa}</span><span class="text-[#6B4E9B]">${item.resultado}</span></div>
+            <p class="text-[11px] text-[#2D2A32]/75">Intentos: ${item.intentos} · Pista: ${item.uso_pista ? 'Sí' : 'No'} · Audio: ${item.uso_audio ? 'Sí' : 'No'}</p>
+            ${item.nota_clinica ? `<p class="text-[11px] text-[#6B4E9B] italic">${item.nota_clinica}</p>` : ''}
+          </div>
+        `).join('')
+        : '<p class="text-[#2D2A32]/55 italic">Aún no hay registros.</p>';
+
+      container.querySelector('.t-export-json').addEventListener('click', exportSessionJson);
+      container.querySelector('.t-export-csv').addEventListener('click', exportSessionCsv);
+
+      const editor = container.querySelector('.t-json-editor');
+      const feedback = container.querySelector('.t-json-feedback');
+      editor.value = JSON.stringify(state.dataset, null, 2);
+
+      container.querySelector('.t-apply-json').addEventListener('click', () => {
+        try {
+          const parsed = JSON.parse(editor.value);
+          if (!Array.isArray(parsed.rondas) || !parsed.rondas.length) throw new Error('Falta arreglo "rondas".');
+          state.dataset = parsed;
+          state.roundIndex = 0;
+          state.showCompletion = false;
+          feedback.textContent = `Aplicado (${parsed.rondas.length} rondas).`;
+          render();
+        } catch (err) {
+          feedback.textContent = `Error: ${err.message}`;
+        }
+      });
+
+      container.querySelector('.t-upload-file').addEventListener('change', (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => { editor.value = String(reader.result || ''); container.querySelector('.t-apply-json').click(); };
+        reader.readAsText(file);
+      });
+    }
+
+    function syncTherapistContainers() {
+      if (state.activeView === 'therapist') mountTherapistControls(el.therapistControlsMount);
+      if (state.modalOpen) mountTherapistControls(el.therapistModalMount);
+    }
+
+    function renderTtsButtonsState() {
+      const canSpeak = state.tts.supported && state.tts.enabled;
+      document.querySelectorAll('.tts-control').forEach((btn) => {
+        btn.classList.toggle('hidden', !state.tts.enabled);
+        btn.disabled = !canSpeak;
+      });
+    }
+
+    function render() {
+      renderTtsFallback();
+      const list = getFilteredRounds();
+      const totalRounds = state.dataset.rondas.length;
+      const completedCount = Object.values(state.completedByRound).filter(Boolean).length;
+
+      if (state.showCompletion || !list.length) {
+        el.childRoundView.classList.add('hidden');
+        el.childCompletionView.classList.remove('hidden');
+        el.childProgressBar.style.width = '100%';
+        el.childCompletionText.textContent = list.length
+          ? `Completaste ${completedCount} de ${totalRounds} rondas del repertorio progresivo.`
+          : 'No hay rondas para el filtro seleccionado. Abrí el Panel o Modal Terapeuta para cambiar de etapa.';
+        syncTherapistContainers();
+        return;
+      }
+
+      el.childCompletionView.classList.add('hidden');
+      el.childRoundView.classList.remove('hidden');
+
+      const round = getCurrentRound();
+      const stage = getStageMeta(round.etapa);
+
+      el.childRoundBadge.textContent = `Ronda ${round.id} de ${totalRounds}`;
+      el.childStageBadge.textContent = stage.label;
+      el.childLevelBadge.textContent = round.nivel.replaceAll('_', ' ');
+      el.childRoundTitle.textContent = round.titulo;
+      el.childRoundSubtitle.textContent = round.consigna_terapeuta || '';
+      el.childInstruction.textContent = round.consigna_nino;
+      el.childTargetLetter.textContent = formatLetter(round);
+      el.childProgressBar.style.width = `${Math.round(((state.roundIndex + 1) / list.length) * 100)}%`;
+
+      el.childHintText.textContent = round.pista?.texto || '';
+      el.childHintArticulatory.textContent = round.pista?.apoyo_articulatorio ? `Apoyo articulatorio: ${round.pista.apoyo_articulatorio}` : '';
+      el.childHintPanel.classList.toggle('hidden', !(state.autoHint || state.hintManualOpen));
+
+      el.btnPrevRound.disabled = state.roundIndex === 0;
+      el.btnNextRound.textContent = state.roundIndex === list.length - 1 ? 'Finalizar' : 'Siguiente';
+
+      if (round.mecanica === 'emparejamiento_sonido') {
+        el.childCardsGrid.classList.add('hidden');
+        el.childMatchingZone.classList.remove('hidden');
+        renderChildMatching(round);
+      } else {
+        el.childMatchingZone.classList.add('hidden');
+        el.childCardsGrid.classList.remove('hidden');
+        renderChildCards(round);
+      }
+
+      renderTtsButtonsState();
+      syncTherapistContainers();
+    }
+
+    function renderChildCards(round) {
+      const options = getRoundOptions(round);
+      const selected = state.selectedByRound[round.id] || [];
+      const answerIds = round.respuesta_correcta?.ids || [];
+
+      el.childCardsGrid.innerHTML = options.map((opt, idx) => {
+        const isSelected = selected.includes(opt.id);
+        const isAnswer = answerIds.includes(opt.id);
+        let box = 'border-[#D8C3A5] bg-[#F8F6F2]/60';
+        if (isSelected) box = 'border-[#6B4E9B] bg-[#6B4E9B]/10 ring-2 ring-[#B8A1D9]';
+        if (state.showAnswers && isAnswer) box = 'border-[#6B4E9B] bg-[#B8A1D9]/35 ring-2 ring-[#6B4E9B]/50';
+
+        const label = formatLabel(opt.etiqueta);
+        const styledLabel = round.pista?.resaltar_inicial
+          ? `<span class="text-[#6B4E9B] underline decoration-2 underline-offset-4">${label.slice(0, 1)}</span>${label.slice(1)}`
+          : label;
+
+        return `
+          <div class="card-tile rounded-2xl border-2 ${box} p-4 flex flex-col items-center justify-center gap-3 text-center relative">
+            <span class="absolute top-3 left-3 text-[11px] font-titulo font-bold text-[#2D2A32]/50">${idx + 1}</span>
+            ${state.showAnswers && isAnswer ? `<span class="absolute top-3 right-3 px-2 py-0.5 rounded-full text-[11px] font-titulo font-bold bg-[#6B4E9B] text-white">${round.mecanica === 'intruso_fonologico' ? 'Intruso' : 'Objetivo'}</span>` : ''}
+            <button type="button" data-opt-id="${opt.id}" aria-label="${opt.aria_label || opt.etiqueta}" aria-pressed="${isSelected}" class="touch-target w-full flex flex-col items-center justify-center gap-3">
+              <div class="w-24 h-24 rounded-2xl bg-white border border-[#D8C3A5]/60 flex items-center justify-center">${SIMPLE_SVG[opt.id] || ''}</div>
+              <span class="font-titulo font-bold text-base text-[#2D2A32]">${styledLabel}</span>
+            </button>
+            <button type="button" data-speak-label="${opt.etiqueta}" aria-label="Escuchar ${opt.etiqueta}" class="tts-control px-3 py-1 rounded-xl border border-[#6B4E9B]/30 bg-white hover:bg-[#6B4E9B]/10 text-[#6B4E9B] font-titulo font-bold text-xs inline-flex items-center gap-1">Escuchar</button>
+          </div>
+        `;
+      }).join('');
+
+      el.childCardsGrid.querySelectorAll('[data-opt-id]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const optId = btn.getAttribute('data-opt-id');
+          const optObj = options.find((o) => o.id === optId);
+          const curr = new Set(state.selectedByRound[round.id] || []);
+          if (round.mecanica === 'intruso_fonologico') state.selectedByRound[round.id] = curr.has(optId) ? [] : [optId];
+          else { if (curr.has(optId)) curr.delete(optId); else curr.add(optId); state.selectedByRound[round.id] = Array.from(curr); }
+          el.childStatusMsg.textContent = '';
+          if (state.tts.enabled && state.tts.readCardsOnClick && optObj) speakText(optObj.etiqueta);
+          render();
+        });
+      });
+
+      el.childCardsGrid.querySelectorAll('[data-speak-label]').forEach((btn) => {
+        btn.addEventListener('click', (e) => { e.stopPropagation(); speakText(btn.getAttribute('data-speak-label')); });
+      });
+    }
+
+    function renderChildMatching(round) {
+      const matches = state.matchesByRound[round.id] || {};
+      const words = getRoundOptions(round);
+      const targets = [
+        { id: 'L', label: `Empieza con ${formatLetter(round)}` },
+        { id: 'OTRA', label: 'Otras letras' }
+      ];
+
+      el.childMatchWords.innerHTML = words.map((opt) => {
+        const assigned = matches[opt.id];
+        const active = state.activeMatchId === opt.id;
+        return `
+          <div class="card-tile rounded-2xl border-2 p-3 flex flex-col items-center gap-2 ${active ? 'border-[#6B4E9B] bg-[#6B4E9B]/10 ring-2 ring-[#B8A1D9]' : 'border-[#D8C3A5] bg-white'}">
+            <button type="button" data-match-opt="${opt.id}" aria-label="${opt.aria_label || opt.etiqueta}" class="touch-target w-full flex flex-col items-center gap-2">
+              <div class="w-16 h-16 flex items-center justify-center">${SIMPLE_SVG[opt.id] || ''}</div>
+              <span class="font-titulo font-bold text-xs">${formatLabel(opt.etiqueta)}</span>
+              <span class="text-[11px] font-medium text-[#6B4E9B]">${assigned ? (assigned === 'L' ? `→ ${round.objetivo.letra}` : '→ Otra') : 'Sin asignar'}</span>
+            </button>
+            <button type="button" data-speak-label="${opt.etiqueta}" class="tts-control px-2.5 py-1 rounded-lg border border-[#6B4E9B]/30 bg-[#F8F6F2] text-[#6B4E9B] font-titulo font-bold text-[11px]">Escuchar</button>
+          </div>
+        `;
+      }).join('');
+
+      el.childMatchTargets.innerHTML = targets.map((t) => {
+        const assignedIds = Object.entries(matches).filter(([, g]) => g === t.id).map(([id]) => id);
+        return `
+          <button type="button" data-match-target="${t.id}" class="touch-target w-full text-left rounded-2xl border-2 border-dashed border-[#6B4E9B]/55 bg-white hover:bg-[#6B4E9B]/5 p-4 space-y-2">
+            <div class="flex items-center justify-between"><span class="font-titulo font-bold text-base text-[#6B4E9B]">${t.label}</span><span class="text-xs text-[#2D2A32]/70">${assignedIds.length} tarjetas</span></div>
+            <div class="flex flex-wrap gap-1.5 min-h-[1.5rem]">${assignedIds.length ? assignedIds.map((id) => {
+              const found = words.find((w) => w.id === id);
+              return `<span class="px-2.5 py-1 rounded-xl text-xs bg-[#F8F6F2] border border-[#D8C3A5]">${found ? formatLabel(found.etiqueta) : id}${state.showAnswers && found ? ` (${found.inicial})` : ''}</span>`;
+            }).join('') : '<span class="text-xs text-[#2D2A32]/50">Tocá para asignar la tarjeta elegida</span>'}</div>
+          </button>
+        `;
+      }).join('');
+
+      el.childMatchWords.querySelectorAll('[data-match-opt]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const optId = btn.getAttribute('data-match-opt');
+          const optObj = words.find((o) => o.id === optId);
+          state.activeMatchId = optId;
+          el.childStatusMsg.textContent = 'Tarjeta elegida. Tocá un casillero.';
+          if (state.tts.enabled && state.tts.readCardsOnClick && optObj) speakText(optObj.etiqueta);
+          render();
+        });
+      });
+
+      el.childMatchWords.querySelectorAll('[data-speak-label]').forEach((btn) => {
+        btn.addEventListener('click', (e) => { e.stopPropagation(); speakText(btn.getAttribute('data-speak-label')); });
+      });
+
+      el.childMatchTargets.querySelectorAll('[data-match-target]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (!state.activeMatchId) { el.childStatusMsg.textContent = 'Primero elegí una tarjeta.'; return; }
+          const group = btn.getAttribute('data-match-target');
+          state.matchesByRound[round.id] = { ...(state.matchesByRound[round.id] || {}), [state.activeMatchId]: group };
+          state.activeMatchId = null;
+          el.childStatusMsg.textContent = '';
+          render();
+        });
+      });
+    }
+
+    function verifyCurrentRound() {
+      const round = getCurrentRound();
+      if (!round) return;
+      state.attemptsByRound[round.id] = (state.attemptsByRound[round.id] || 0) + 1;
+      const usedHint = Boolean(state.hintUsedByRound[round.id]);
+      const usedAudio = Boolean(state.audioUsedByRound[round.id]);
+      let ok = false;
+      let chosen = '';
+
+      if (round.mecanica === 'emparejamiento_sonido') {
+        const matches = state.matchesByRound[round.id] || {};
+        const opts = getRoundOptions(round);
+        ok = opts.every((o) => matches[o.id] === (o.inicial === round.objetivo.letra ? 'L' : 'OTRA'));
+        chosen = JSON.stringify(matches);
+      } else {
+        const selected = state.selectedByRound[round.id] || [];
+        const expected = (round.respuesta_correcta?.ids || []).filter((id) => getRoundOptions(round).some((o) => o.id === id));
+        ok = expected.length === selected.length && expected.every((id) => selected.includes(id));
+        chosen = selected.join('|');
+      }
+
+      state.completedByRound[round.id] = ok;
+      el.childStatusMsg.textContent = ok ? '¡Muy bien! Respuesta coherente con el sonido objetivo.' : 'Revisemos: podés usar la pista fonética o intentar de nuevo.';
+
+      state.sessionLogs.push({
+        timestamp: new Date().toISOString(),
+        ronda_id: round.id,
+        etapa: round.etapa,
+        mecanica: round.mecanica,
+        intentos: state.attemptsByRound[round.id],
+        uso_pista: usedHint,
+        uso_audio: usedAudio,
+        respuesta_elegida: chosen,
+        resultado: ok ? 'OK' : 'REVISAR',
+        nota_clinica: state.noteDraft.trim()
+      });
+      render();
+    }
+
+    function downloadFile(content, filename, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function exportSessionJson() {
+      downloadFile(JSON.stringify({ meta: state.dataset.meta, exported_at: new Date().toISOString(), registros: state.sessionLogs }, null, 2), 'sesion_progresiva_fonologica.json', 'application/json');
+    }
+
+    function exportSessionCsv() {
+      const headers = ['timestamp', 'ronda_id', 'etapa', 'mecanica', 'intentos', 'uso_pista', 'uso_audio', 'respuesta_elegida', 'resultado', 'nota_clinica'];
+      const rows = state.sessionLogs.map((r) => headers.map((h) => `"${String(r[h] ?? '').replaceAll('"', '""')}"`).join(','));
+      downloadFile([headers.join(','), ...rows].join('\n'), 'sesion_progresiva_fonologica.csv', 'text/csv;charset=utf-8;');
+    }
+
+    el.tabChild.addEventListener('click', () => setActiveView('child'));
+    el.tabTherapist.addEventListener('click', () => setActiveView('therapist'));
+    el.btnBackToChild.addEventListener('click', () => setActiveView('child'));
+    el.btnOpenModal.addEventListener('click', () => setModalOpen(true));
+    el.btnCloseModal.addEventListener('click', () => setModalOpen(false));
+    el.therapistModal.addEventListener('click', (e) => { if (e.target === el.therapistModal) setModalOpen(false); });
+
+    el.btnTtsInstruction.addEventListener('click', () => { const r = getCurrentRound(); if (r) speakText(r.consigna_nino); });
+    el.btnTtsHint.addEventListener('click', () => {
+      const r = getCurrentRound();
+      if (!r) return;
+      state.hintUsedByRound[r.id] = true;
+      speakText([r.pista?.texto, r.pista?.apoyo_articulatorio].filter(Boolean).join('. '));
+    });
+
+    el.btnPrevRound.addEventListener('click', () => { if (state.roundIndex > 0) { stopSpeech(); state.roundIndex -= 1; state.hintManualOpen = false; el.childStatusMsg.textContent = ''; render(); } });
+    el.btnNextRound.addEventListener('click', () => {
+      const list = getFilteredRounds();
+      stopSpeech();
+      if (state.roundIndex < list.length - 1) { state.roundIndex += 1; state.hintManualOpen = false; el.childStatusMsg.textContent = ''; render(); }
+      else { state.showCompletion = true; render(); }
+    });
+
+    el.btnChildHint.addEventListener('click', () => { const r = getCurrentRound(); if (r) state.hintUsedByRound[r.id] = true; state.hintManualOpen = !state.hintManualOpen; render(); });
+    el.btnChildCheck.addEventListener('click', verifyCurrentRound);
+
+    el.btnPlayAgain.addEventListener('click', () => {
+      stopSpeech();
+      state.stageFilter = 'todas';
+      state.levelFilter = 'todas';
+      state.roundIndex = 0;
+      state.showCompletion = false;
+      state.selectedByRound = {};
+      state.matchesByRound = {};
+      state.attemptsByRound = {};
+      state.hintUsedByRound = {};
+      state.audioUsedByRound = {};
+      state.completedByRound = {};
+      state.sessionLogs = [];
+      state.hintManualOpen = false;
+      el.childStatusMsg.textContent = '';
+      render();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && state.modalOpen) { setModalOpen(false); return; }
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) return;
+      if (e.key === 'ArrowRight') el.btnNextRound.click();
+      if (e.key === 'ArrowLeft') el.btnPrevRound.click();
+      if (e.key === 'Enter') verifyCurrentRound();
+      const num = Number(e.key);
+      if (num >= 1 && num <= 5) {
+        const btns = el.childCardsGrid.querySelectorAll('[data-opt-id]');
+        if (btns[num - 1]) btns[num - 1].click();
+      }
+    });
+
+    if (state.tts.supported) {
+      refreshVoices();
+      window.speechSynthesis.addEventListener('voiceschanged', () => { refreshVoices(); render(); });
+    }
+
+    render();
+  </script>
+</body>
+</html>
